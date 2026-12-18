@@ -83,6 +83,8 @@ def main():
                 'licencia': reg['license'], 'atribucion': reg['attribution'], 'avisos': inf.get('warnings', []),
                 **({'error_horneado': inf['error']} if 'error' in inf else {}),
             })
+    existentes = {(c['fuente'], c['id']) for c in clips}
+    fallidos = [{'fuente': f, 'id': cid, 'error': v['error']} for (f, cid), v in sorted(informes.items()) if 'error' in v and (f, cid) not in existentes]
     externos = []
     for f in sorted((RAIZ / 'externos').glob('*.json')) if (RAIZ / 'externos').exists() else []:
         externos.append(json.loads(f.read_text()))
@@ -90,9 +92,15 @@ def main():
               'esqueleto': 'generador de personajes: 53 huesos humanoides, nombres tipo VRM/Unity, Y arriba, frente +Z, metros, 60 fps',
               'formato_clip': 'character-motion-clip v1 (ver docs/FORMATO.md); los .json.gz son el mismo JSON con 4 decimales y gzip',
               'total': len(clips), 'por_fuente': {k: sum(c['fuente'] == k for c in clips) for k in sorted({c['fuente'] for c in clips})},
-              'clips': clips, 'externos': externos}
+              'clips': clips, 'externos': externos, 'fallidos': fallidos}
     (RAIZ / 'catalogo.json').write_text(json.dumps(salida, ensure_ascii=False, separators=(',', ':')) + '\n')
-    print(len(clips), 'clips en catalogo.json', salida['por_fuente'])
+    import csv
+    with open(RAIZ / 'catalogo.csv', 'w', newline='', encoding='utf8') as f:  # para navegarlo en GitHub o una hoja de cálculo
+        w = csv.writer(f)
+        w.writerow(['id', 'fuente', 'grupo', 'descripcion', 'etiquetas', 'duracion_s', 'bucle', 'avance_m', 'archivo'])
+        for c in clips:
+            w.writerow([c['id'], c['fuente'], c['grupo'], c['descripcion'], ';'.join(c['etiquetas']), c['duracion_s'], c['bucle'], c['avance_m'], c['archivo']])
+    print(len(clips), 'clips en catalogo.json', salida['por_fuente'], f'{len(fallidos)} tomas fallidas')
 
 
 if __name__ == '__main__':
