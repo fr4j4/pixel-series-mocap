@@ -61,7 +61,7 @@ clip pasa por el retarget con bisagras, pies fijos por IK, límites articulares 
 (patinaje de más de 5 mm, un pico aislado, una articulación ligeramente fuera de límite). Las tomas se hornean enteras, sin recorte, salvo la selección y 100STYLE.
 
 - **CMU:** cada toma se orienta por la dirección de avance; las que casi no avanzan, por el pecho. La descripción es la del índice oficial de CMU; las tomas que el índice no describe llevan el título oficial de su sujeto.
-- **ACCAD:** BVH de Male 1, Male 2 y Female 1. La descripción sale del catálogo en PDF de ACCAD; si no se pudo alinear con el nombre del archivo, se usa el nombre.
+- **ACCAD:** BVH de Male 1, Male 2 y Female 1. La descripción sale del catálogo en PDF de ACCAD; si no se pudo alinear con el nombre del archivo, se usa el nombre. Los 215 clips de Male 1 y Male 2 están horneados con el reposo calibrado de `movimiento/calibrar_accad.py` (pixel-series-studio, PR 112): la pose cero de esos dos esqueletos no es una T-pose y la primera versión salía con columna, cuello y piernas torcidos.
 - **Quaternius:** animaciones hechas a mano, no captura; los ciclos de un solo cuadro de apoyo se usan enteros.
 - **100STYLE:** cada toma se recorta al tramo útil de `Frame_Cuts.csv`, con un máximo de 20 s (las originales duran hasta 2 minutos).
 

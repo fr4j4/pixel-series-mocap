@@ -87,20 +87,20 @@ Male1_A13_Skipping,accad,Male1_bvh,Skipping,saltito;toma única,3.7667,False,7.2
 Male1_A14_StandToSkip,accad,Male1_bvh,Skip,saltito;toma única,4.7333,False,6.1925,clips/accad/Male1_bvh/Male1_A14_StandToSkip.json.gz
 Male1_A15_SkipToStand_Take_001,accad,Male1_bvh,Skip To Stand_Take_001,de pie;saltito;toma única,5.4,False,5.8521,clips/accad/Male1_bvh/Male1_A15_SkipToStand_Take_001.json.gz
 Male1_A1_Stand,accad,Male1_bvh,Stand,de pie;toma única,6.2,False,0.4543,clips/accad/Male1_bvh/Male1_A1_Stand.json.gz
-Male1_A2_Sway,accad,Male1_bvh,Sway,toma única,9.3667,False,-0.0053,clips/accad/Male1_bvh/Male1_A2_Sway.json.gz
-Male1_A3_SwingArms,accad,Male1_bvh,Swing arms,balanceo;toma única,5.7333,False,0.0005,clips/accad/Male1_bvh/Male1_A3_SwingArms.json.gz
-Male1_A4_LookAround,accad,Male1_bvh,Look around,toma única,15.9333,False,0.0024,clips/accad/Male1_bvh/Male1_A4_LookAround.json.gz
-Male1_A5_PickUpBox,accad,Male1_bvh,Pick up box,caja;recoger;toma única,4.7,False,-0.001,clips/accad/Male1_bvh/Male1_A5_PickUpBox.json.gz
-Male1_A6_LiftBox,accad,Male1_bvh,Lift box,caja;levantar peso;toma única,4.9333,False,-0.0005,clips/accad/Male1_bvh/Male1_A6_LiftBox.json.gz
-Male1_A7_Crouch,accad,Male1_bvh,Crouch,agachado;toma única,5.9667,False,0.001,clips/accad/Male1_bvh/Male1_A7_Crouch.json.gz
+Male1_A2_Sway,accad,Male1_bvh,Sway,toma única,9.3667,False,0.0219,clips/accad/Male1_bvh/Male1_A2_Sway.json.gz
+Male1_A3_SwingArms,accad,Male1_bvh,Swing arms,balanceo;toma única,5.7333,False,-0.0001,clips/accad/Male1_bvh/Male1_A3_SwingArms.json.gz
+Male1_A4_LookAround,accad,Male1_bvh,Look around,toma única,15.9333,False,0.0136,clips/accad/Male1_bvh/Male1_A4_LookAround.json.gz
+Male1_A5_PickUpBox,accad,Male1_bvh,Pick up box,caja;recoger;toma única,4.7,False,-0.0157,clips/accad/Male1_bvh/Male1_A5_PickUpBox.json.gz
+Male1_A6_LiftBox,accad,Male1_bvh,Lift box,caja;levantar peso;toma única,4.9333,False,-0.0071,clips/accad/Male1_bvh/Male1_A6_LiftBox.json.gz
+Male1_A7_Crouch,accad,Male1_bvh,Crouch,agachado;toma única,5.9667,False,0.0168,clips/accad/Male1_bvh/Male1_A7_Crouch.json.gz
 Male1_A8_CrouchToLie,accad,Male1_bvh,Crouch to lie (not completely flat on the ground),acostarse;agachado;toma única,6.6,False,1.0665,clips/accad/Male1_bvh/Male1_A8_CrouchToLie.json.gz
-Male1_A9_LieDown,accad,Male1_bvh,Lie down (not completely flat on the ground) to lie down flat on the ground,acostarse;toma única,8.2667,False,0.0002,clips/accad/Male1_bvh/Male1_A9_LieDown.json.gz
+Male1_A9_LieDown,accad,Male1_bvh,Lie down (not completely flat on the ground) to lie down flat on the ground,acostarse;toma única,8.2667,False,-0.0001,clips/accad/Male1_bvh/Male1_A9_LieDown.json.gz
 Male1_B10_WalkTurnLeft45,accad,Male1_bvh,"Walk backward, stop, walk forward",caminar;frenada;hacia atrás;toma única,7.4,False,5.7631,clips/accad/Male1_bvh/Male1_B10_WalkTurnLeft45.json.gz
 Male1_B11_WalkTurnLeft135,accad,Male1_bvh,"Walk, turn left 90 midway, walk",caminar;giro;toma única,7.6667,False,2.3177,clips/accad/Male1_bvh/Male1_B11_WalkTurnLeft135.json.gz
 Male1_B12_WalkTurnRight90,accad,Male1_bvh,"Walk, turn left 45 midway, walk",caminar;giro;toma única,9.0,False,5.3153,clips/accad/Male1_bvh/Male1_B12_WalkTurnRight90.json.gz
 Male1_B13_WalkTurnRight45,accad,Male1_bvh,"Walk, turn left 135 midway, walk",caminar;giro;toma única,7.8,False,6.6698,clips/accad/Male1_bvh/Male1_B13_WalkTurnRight45.json.gz
 Male1_B14_WalkTurnRight135,accad,Male1_bvh,"Walk, turn right 90 midway, walk",caminar;giro;toma única,7.3333,False,2.4058,clips/accad/Male1_bvh/Male1_B14_WalkTurnRight135.json.gz
-Male1_B15_WalkTurnAround,accad,Male1_bvh,"Walk, turn right 45 midway, walk",caminar;giro;toma única,10.1667,False,0.1028,clips/accad/Male1_bvh/Male1_B15_WalkTurnAround.json.gz
+Male1_B15_WalkTurnAround,accad,Male1_bvh,"Walk, turn right 45 midway, walk",caminar;giro;toma única,10.1667,False,0.3506,clips/accad/Male1_bvh/Male1_B15_WalkTurnAround.json.gz
 Male1_B16_WalkTrunChange,accad,Male1_bvh,"Walk, turn right 135 midway, walk",caminar;giro;toma única,10.4667,False,3.8471,clips/accad/Male1_bvh/Male1_B16_WalkTrunChange.json.gz
 Male1_B17_Walk2Hop2Walk,accad,Male1_bvh,"Walk, turn around, walk",caminar;giro;toma única,6.0,False,7.121,clips/accad/Male1_bvh/Male1_B17_Walk2Hop2Walk.json.gz
 Male1_B18_Walk2Leap2Walk,accad,Male1_bvh,"Walk, turn change direction",caminar;giro;toma única,6.8333,False,7.2896,clips/accad/Male1_bvh/Male1_B18_Walk2Leap2Walk.json.gz
@@ -138,7 +138,7 @@ Male1_C13_RunTurnLeft135,accad,Male1_bvh,"Run,turn left 135 midway,run",correr;g
 Male1_C14_RunTurnRight90,accad,Male1_bvh,"Run,turn right 90 midway,run",correr;giro;toma única,2.3,False,4.7789,clips/accad/Male1_bvh/Male1_C14_RunTurnRight90.json.gz
 Male1_C15_RunTurnRight45,accad,Male1_bvh,"Run,turn right 45 midway,run",correr;giro;toma única,1.7,False,5.3874,clips/accad/Male1_bvh/Male1_C15_RunTurnRight45.json.gz
 Male1_C16_RunTurnRight135,accad,Male1_bvh,"Run,turn right 135 midway,run",correr;giro;toma única,2.3667,False,3.1494,clips/accad/Male1_bvh/Male1_C16_RunTurnRight135.json.gz
-Male1_C17_RunTurnAround,accad,Male1_bvh,"Run,turn around,run",correr;giro;toma única,3.3333,False,0.0108,clips/accad/Male1_bvh/Male1_C17_RunTurnAround.json.gz
+Male1_C17_RunTurnAround,accad,Male1_bvh,"Run,turn around,run",correr;giro;toma única,3.3333,False,-0.2669,clips/accad/Male1_bvh/Male1_C17_RunTurnAround.json.gz
 Male1_C18_RunTurnChangeDirection,accad,Male1_bvh,"Run,turn change direction,run",correr;giro;toma única,2.0667,False,4.6894,clips/accad/Male1_bvh/Male1_C18_RunTurnChangeDirection.json.gz
 Male1_C19_Run2Hop2Walk,accad,Male1_bvh,Run to hop to walk,caminar;correr;salto;toma única,3.7667,False,6.9065,clips/accad/Male1_bvh/Male1_C19_Run2Hop2Walk.json.gz
 Male1_C20_Run2Jump2Walk,accad,Male1_bvh,Run to jump to walk,caminar;correr;salto;toma única,3.4667,False,6.6603,clips/accad/Male1_bvh/Male1_C20_Run2Jump2Walk.json.gz
@@ -155,21 +155,21 @@ Male2_A12_CrawlBackwards,accad,Male2_bvh,Crawl backward,gateo;hacia atrás;toma 
 Male2_A13_Skip,accad,Male2_bvh,Skip,saltito;toma única,3.4333,False,8.0805,clips/accad/Male2_bvh/Male2_A13_Skip.json.gz
 Male2_A14_StandToSkip,accad,Male2_bvh,Stand to skip,de pie;saltito;toma única,4.1333,False,2.9125,clips/accad/Male2_bvh/Male2_A14_StandToSkip.json.gz
 Male2_A15_SkipToStand,accad,Male2_bvh,Skip to stand,de pie;saltito;toma única,3.3667,False,3.5179,clips/accad/Male2_bvh/Male2_A15_SkipToStand.json.gz
-Male2_A1_Stand,accad,Male2_bvh,Stand,de pie;toma única,3.8,False,-0.0028,clips/accad/Male2_bvh/Male2_A1_Stand.json.gz
-Male2_A2_Sway,accad,Male2_bvh,Sway,toma única,10.6667,False,0.0226,clips/accad/Male2_bvh/Male2_A2_Sway.json.gz
-Male2_A3_SwingArms,accad,Male2_bvh,Swing arms,balanceo;toma única,10.65,False,-0.0084,clips/accad/Male2_bvh/Male2_A3_SwingArms.json.gz
-Male2_A4_LookAround,accad,Male2_bvh,Look around,toma única,16.05,False,0.0028,clips/accad/Male2_bvh/Male2_A4_LookAround.json.gz
-Male2_A5_PickUpBox,accad,Male2_bvh,Pick up box,caja;recoger;toma única,5.9833,False,-0.0098,clips/accad/Male2_bvh/Male2_A5_PickUpBox.json.gz
-Male2_A6_BoxLift,accad,Male2_bvh,Lift box,caja;levantar peso;toma única,11.0833,False,-0.0021,clips/accad/Male2_bvh/Male2_A6_BoxLift.json.gz
-Male2_A7_Crouch,accad,Male2_bvh,Crouch,agachado;toma única,4.4167,False,0.0921,clips/accad/Male2_bvh/Male2_A7_Crouch.json.gz
-Male2_A8_CrouchToLie,accad,Male2_bvh,Crouch to lie down (not completely flat on the ground),acostarse;agachado;toma única,5.7333,False,-0.0126,clips/accad/Male2_bvh/Male2_A8_CrouchToLie.json.gz
-Male2_A9_Lie,accad,Male2_bvh,Lie down,acostarse;toma única,3.1,False,-0.0005,clips/accad/Male2_bvh/Male2_A9_Lie.json.gz
+Male2_A1_Stand,accad,Male2_bvh,Stand,de pie;toma única,3.8,False,0.0078,clips/accad/Male2_bvh/Male2_A1_Stand.json.gz
+Male2_A2_Sway,accad,Male2_bvh,Sway,toma única,10.6667,False,0.0138,clips/accad/Male2_bvh/Male2_A2_Sway.json.gz
+Male2_A3_SwingArms,accad,Male2_bvh,Swing arms,balanceo;toma única,10.65,False,0.0419,clips/accad/Male2_bvh/Male2_A3_SwingArms.json.gz
+Male2_A4_LookAround,accad,Male2_bvh,Look around,toma única,16.05,False,0.0152,clips/accad/Male2_bvh/Male2_A4_LookAround.json.gz
+Male2_A5_PickUpBox,accad,Male2_bvh,Pick up box,caja;recoger;toma única,5.9833,False,-0.0069,clips/accad/Male2_bvh/Male2_A5_PickUpBox.json.gz
+Male2_A6_BoxLift,accad,Male2_bvh,Lift box,caja;levantar peso;toma única,11.0833,False,0.0043,clips/accad/Male2_bvh/Male2_A6_BoxLift.json.gz
+Male2_A7_Crouch,accad,Male2_bvh,Crouch,agachado;toma única,4.4167,False,-0.2376,clips/accad/Male2_bvh/Male2_A7_Crouch.json.gz
+Male2_A8_CrouchToLie,accad,Male2_bvh,Crouch to lie down (not completely flat on the ground),acostarse;agachado;toma única,5.7333,False,0.2078,clips/accad/Male2_bvh/Male2_A8_CrouchToLie.json.gz
+Male2_A9_Lie,accad,Male2_bvh,Lie down,acostarse;toma única,3.1,False,-0.0011,clips/accad/Male2_bvh/Male2_A9_Lie.json.gz
 Male2_B10_WalkTurnLeft45,accad,Male2_bvh,"Walk,turn left 45 midway,walk",caminar;giro;toma única,4.9333,False,5.2152,clips/accad/Male2_bvh/Male2_B10_WalkTurnLeft45.json.gz
 Male2_B11_WalkTurnLeft135,accad,Male2_bvh,"Walk,turn left 135 midway,walk",caminar;giro;toma única,5.5333,False,2.1923,clips/accad/Male2_bvh/Male2_B11_WalkTurnLeft135.json.gz
 Male2_B12_WalkTurnRight90,accad,Male2_bvh,"Walk,turn right 90 midway,walk",caminar;giro;toma única,5.3667,False,4.8062,clips/accad/Male2_bvh/Male2_B12_WalkTurnRight90.json.gz
 Male2_B13_WalkTurnRight135,accad,Male2_bvh,"Walk,turn right 45 midway,walk",caminar;giro;toma única,6.3333,False,3.2686,clips/accad/Male2_bvh/Male2_B13_WalkTurnRight135.json.gz
 Male2_B14_WalkTurnRight45,accad,Male2_bvh,"Walk,turn right 135 midway,walk",caminar;giro;toma única,4.9333,False,6.4856,clips/accad/Male2_bvh/Male2_B14_WalkTurnRight45.json.gz
-Male2_B15_WalkTurnAround,accad,Male2_bvh,"walk,turn around,walk",caminar;giro;toma única,6.8667,False,0.007,clips/accad/Male2_bvh/Male2_B15_WalkTurnAround.json.gz
+Male2_B15_WalkTurnAround,accad,Male2_bvh,"walk,turn around,walk",caminar;giro;toma única,6.8667,False,-0.0764,clips/accad/Male2_bvh/Male2_B15_WalkTurnAround.json.gz
 Male2_B16_WalkTurnChange,accad,Male2_bvh,"Walk,change direction,walk",caminar;toma única,7.1667,False,6.6276,clips/accad/Male2_bvh/Male2_B16_WalkTurnChange.json.gz
 Male2_B17_WalkToHopToWalk,accad,Male2_bvh,Walk to hop to walk,caminar;salto;toma única,3.7333,False,6.0012,clips/accad/Male2_bvh/Male2_B17_WalkToHopToWalk.json.gz
 Male2_B18_WalkToLeapToWalk,accad,Male2_bvh,Walk to leap to walk,caminar;salto;toma única,4.1333,False,7.9319,clips/accad/Male2_bvh/Male2_B18_WalkToLeapToWalk.json.gz
@@ -188,7 +188,7 @@ Male2_B4_StandToWalkBackwards,accad,Male2_bvh,Stand to walk backward,caminar;de 
 Male2_B5_WalkBackwards,accad,Male2_bvh,Walk backward,caminar;hacia atrás;toma única,6.3,False,8.3629,clips/accad/Male2_bvh/Male2_B5_WalkBackwards.json.gz
 Male2_B6_WalkBackwardsToStand,accad,Male2_bvh,Walk backward to stand,caminar;de pie;hacia atrás;toma única,6.2333,False,5.0421,clips/accad/Male2_bvh/Male2_B6_WalkBackwardsToStand.json.gz
 Male2_B7_WalkBackwardsTurnForward,accad,Male2_bvh,"Walk backward,turn around,walk forward",caminar;giro;hacia atrás;toma única,6.0667,False,7.962,clips/accad/Male2_bvh/Male2_B7_WalkBackwardsTurnForward.json.gz
-Male2_B8_WalkBackwardsStopForward,accad,Male2_bvh,"Walk backward,stop,walk forward",caminar;frenada;hacia atrás;toma única,6.4,False,0.002,clips/accad/Male2_bvh/Male2_B8_WalkBackwardsStopForward.json.gz
+Male2_B8_WalkBackwardsStopForward,accad,Male2_bvh,"Walk backward,stop,walk forward",caminar;frenada;hacia atrás;toma única,6.4,False,-0.0542,clips/accad/Male2_bvh/Male2_B8_WalkBackwardsStopForward.json.gz
 Male2_B9_WalkTurnLeft90,accad,Male2_bvh,"Walk,turn left 90 midway,walk",caminar;giro;toma única,5.0333,False,4.0316,clips/accad/Male2_bvh/Male2_B9_WalkTurnLeft90.json.gz
 Male2_C10_RunBackwardsStopRunForward,accad,Male2_bvh,"Run backward,stop,run forward",correr;frenada;hacia atrás;toma única,3.8333,False,0.7639,clips/accad/Male2_bvh/Male2_C10_RunBackwardsStopRunForward.json.gz
 Male2_C11_RunTurnLeft90,accad,Male2_bvh,"Run,turn left 90 midway,run",correr;giro;toma única,2.1,False,3.5896,clips/accad/Male2_bvh/Male2_C11_RunTurnLeft90.json.gz
@@ -196,7 +196,7 @@ Male2_C12_RunTurnLeft45,accad,Male2_bvh,"Run,turn left 45 midway,run",correr;gir
 Male2_C13_RunTurnLeft135,accad,Male2_bvh,"Run,turn left 135 midway,run",correr;giro;toma única,2.5667,False,2.2543,clips/accad/Male2_bvh/Male2_C13_RunTurnLeft135.json.gz
 Male2_C14_RunTurnRight90,accad,Male2_bvh,"Run,turn right 90 midway,run",correr;giro;toma única,2.4667,False,4.909,clips/accad/Male2_bvh/Male2_C14_RunTurnRight90.json.gz
 Male2_C15_RunTurnRight45,accad,Male2_bvh,"Run,turn right 45 midway,run",correr;giro;toma única,2.5,False,6.3797,clips/accad/Male2_bvh/Male2_C15_RunTurnRight45.json.gz
-Male2_C16_RunTurnAround,accad,Male2_bvh,"Run,turn right 135 midway,run",correr;giro;toma única,3.4667,False,0.0758,clips/accad/Male2_bvh/Male2_C16_RunTurnAround.json.gz
+Male2_C16_RunTurnAround,accad,Male2_bvh,"Run,turn right 135 midway,run",correr;giro;toma única,3.4667,False,-0.325,clips/accad/Male2_bvh/Male2_C16_RunTurnAround.json.gz
 Male2_C16_RunTurnRight135,accad,Male2_bvh,"Run,change direction,run",correr;toma única,2.6,False,2.3678,clips/accad/Male2_bvh/Male2_C16_RunTurnRight135.json.gz
 Male2_C17_RunChangeDirection,accad,Male2_bvh,Run to hop to walk,caminar;correr;salto;toma única,2.5333,False,6.4193,clips/accad/Male2_bvh/Male2_C17_RunChangeDirection.json.gz
 Male2_C18_RunToHopToWalk,accad,Male2_bvh,Run to jump to walk,caminar;correr;salto;toma única,3.9667,False,7.6986,clips/accad/Male2_bvh/Male2_C18_RunToHopToWalk.json.gz
@@ -216,85 +216,85 @@ Male2_C7_RunBackwards,accad,Male2_bvh,Run backward,correr;hacia atrás;toma úni
 Male2_C8_RunBackwardsToStand,accad,Male2_bvh,Run backward to stand,correr;de pie;hacia atrás;toma única,3.2,False,4.4619,clips/accad/Male2_bvh/Male2_C8_RunBackwardsToStand.json.gz
 Male2_C9_RunBackwardsTurnRunForward,accad,Male2_bvh,"Run backward,turn around,run forward",correr;giro;hacia atrás;toma única,2.9,False,7.1744,clips/accad/Male2_bvh/Male2_C9_RunBackwardsTurnRunForward.json.gz
 Male2_D10_Victory2,accad,Male2_bvh,Victory 2,toma única,10.6333,False,0.9438,clips/accad/Male2_bvh/Male2_D10_Victory2.json.gz
-Male2_D11_ReadyToTaunt1ToReady,accad,Male2_bvh,Ready to crouch,agachado;toma única,5.3667,False,0.0256,clips/accad/Male2_bvh/Male2_D11_ReadyToTaunt1ToReady.json.gz
-Male2_D12_ReadyToTaunt1ToReady,accad,Male2_bvh,Ready To Taunt 1To Ready,toma única,5.3667,False,0.1491,clips/accad/Male2_bvh/Male2_D12_ReadyToTaunt1ToReady.json.gz
-Male2_D13_CrouchToReady,accad,Male2_bvh,Crouch To Ready,agachado;toma única,3.7333,False,0.1125,clips/accad/Male2_bvh/Male2_D13_CrouchToReady.json.gz
-Male2_D14_ReadyToCrouch,accad,Male2_bvh,Ready To Crouch,agachado;toma única,3.3,False,0.0202,clips/accad/Male2_bvh/Male2_D14_ReadyToCrouch.json.gz
-Male2_D15_SwitchStance,accad,Male2_bvh,Switch stance,toma única,3.0333,False,-0.1206,clips/accad/Male2_bvh/Male2_D15_SwitchStance.json.gz
-Male2_D16_SwitchStanceMore,accad,Male2_bvh,Switch stance more,toma única,4.8667,False,0.065,clips/accad/Male2_bvh/Male2_D16_SwitchStanceMore.json.gz
-Male2_D1_StandToReady,accad,Male2_bvh,Ready to relax,toma única,2.9333,False,0.0699,clips/accad/Male2_bvh/Male2_D1_StandToReady.json.gz
+Male2_D11_ReadyToTaunt1ToReady,accad,Male2_bvh,Ready to crouch,agachado;toma única,5.3667,False,0.0677,clips/accad/Male2_bvh/Male2_D11_ReadyToTaunt1ToReady.json.gz
+Male2_D12_ReadyToTaunt1ToReady,accad,Male2_bvh,Ready To Taunt 1To Ready,toma única,5.3667,False,0.0917,clips/accad/Male2_bvh/Male2_D12_ReadyToTaunt1ToReady.json.gz
+Male2_D13_CrouchToReady,accad,Male2_bvh,Crouch To Ready,agachado;toma única,3.7333,False,0.0413,clips/accad/Male2_bvh/Male2_D13_CrouchToReady.json.gz
+Male2_D14_ReadyToCrouch,accad,Male2_bvh,Ready To Crouch,agachado;toma única,3.3,False,-0.0908,clips/accad/Male2_bvh/Male2_D14_ReadyToCrouch.json.gz
+Male2_D15_SwitchStance,accad,Male2_bvh,Switch stance,toma única,3.0333,False,0.076,clips/accad/Male2_bvh/Male2_D15_SwitchStance.json.gz
+Male2_D16_SwitchStanceMore,accad,Male2_bvh,Switch stance more,toma única,4.8667,False,0.0038,clips/accad/Male2_bvh/Male2_D16_SwitchStanceMore.json.gz
+Male2_D1_StandToReady,accad,Male2_bvh,Ready to relax,toma única,2.9333,False,-0.2659,clips/accad/Male2_bvh/Male2_D1_StandToReady.json.gz
 Male2_D2_WalkToReady,accad,Male2_bvh,Ready to walk away,caminar;toma única,4.3667,False,3.2288,clips/accad/Male2_bvh/Male2_D2_WalkToReady.json.gz
 Male2_D3_RunToReady,accad,Male2_bvh,Ready to run,correr;toma única,2.3333,False,2.8539,clips/accad/Male2_bvh/Male2_D3_RunToReady.json.gz
-Male2_D4_ReadyToRelax,accad,Male2_bvh,Bow to ready,reverencia;toma única,4.0667,False,-0.0782,clips/accad/Male2_bvh/Male2_D4_ReadyToRelax.json.gz
+Male2_D4_ReadyToRelax,accad,Male2_bvh,Bow to ready,reverencia;toma única,4.0667,False,-0.0625,clips/accad/Male2_bvh/Male2_D4_ReadyToRelax.json.gz
 Male2_D5_ReadyToWalkAway,accad,Male2_bvh,Warm up to ready to warm up,toma única,4.4333,False,3.889,clips/accad/Male2_bvh/Male2_D5_ReadyToWalkAway.json.gz
 Male2_D6_ReadyToRun,accad,Male2_bvh,Ready to taunt to ready 1,toma única,2.5667,False,5.326,clips/accad/Male2_bvh/Male2_D6_ReadyToRun.json.gz
 Male2_D7_WalkToBow,accad,Male2_bvh,Walk To Bow,caminar;reverencia;toma única,6.0667,False,3.2069,clips/accad/Male2_bvh/Male2_D7_WalkToBow.json.gz
-Male2_D8_BowToReady,accad,Male2_bvh,Ready to taunt to ready 2,toma única,4.2667,False,0.0821,clips/accad/Male2_bvh/Male2_D8_BowToReady.json.gz
-Male2_D9_Victory1,accad,Male2_bvh,Victory 1,toma única,13.2,False,0.1128,clips/accad/Male2_bvh/Male2_D9_Victory1.json.gz
+Male2_D8_BowToReady,accad,Male2_bvh,Ready to taunt to ready 2,toma única,4.2667,False,-0.1558,clips/accad/Male2_bvh/Male2_D8_BowToReady.json.gz
+Male2_D9_Victory1,accad,Male2_bvh,Victory 1,toma única,13.2,False,-0.0644,clips/accad/Male2_bvh/Male2_D9_Victory1.json.gz
 Male2_D9_WarmUpToReadyToWarmUp,accad,Male2_bvh,Crouch to ready,agachado;toma única,8.6667,False,0.5856,clips/accad/Male2_bvh/Male2_D9_WarmUpToReadyToWarmUp.json.gz
-Male2_E10_BodyHookRight,accad,Male2_bvh,Body hook right,puñetazo;toma única,2.3667,False,-0.0029,clips/accad/Male2_bvh/Male2_E10_BodyHookRight.json.gz
+Male2_E10_BodyHookRight,accad,Male2_bvh,Body hook right,puñetazo;toma única,2.3667,False,0.0052,clips/accad/Male2_bvh/Male2_E10_BodyHookRight.json.gz
 Male2_E10_SideStepRight,accad,Male2_bvh,Side step right,escalón;paso lateral;toma única,1.9333,False,0.6678,clips/accad/Male2_bvh/Male2_E10_SideStepRight.json.gz
-Male2_E11_BackfistLeft,accad,Male2_bvh,Backfist Left,toma única,2.3333,False,-0.086,clips/accad/Male2_bvh/Male2_E11_BackfistLeft.json.gz
-Male2_E11_BlockLeftHigh,accad,Male2_bvh,Block left high,bloqueo;toma única,2.7,False,0.0491,clips/accad/Male2_bvh/Male2_E11_BlockLeftHigh.json.gz
-Male2_E12_BackfistRight,accad,Male2_bvh,Backfist Right,toma única,2.3667,False,0.0345,clips/accad/Male2_bvh/Male2_E12_BackfistRight.json.gz
-Male2_E12_BlockLeftLow,accad,Male2_bvh,Block left low,bloqueo;toma única,2.4667,False,-0.0981,clips/accad/Male2_bvh/Male2_E12_BlockLeftLow.json.gz
-Male2_E13_BlockRightHigh,accad,Male2_bvh,Block right high,bloqueo;toma única,3.1,False,-0.0054,clips/accad/Male2_bvh/Male2_E13_BlockRightHigh.json.gz
-Male2_E13_BodyCrossLeft,accad,Male2_bvh,Body cross left,toma única,2.1667,False,-0.0335,clips/accad/Male2_bvh/Male2_E13_BodyCrossLeft.json.gz
-Male2_E14_BlockRightLow,accad,Male2_bvh,Block right low,bloqueo;toma única,2.9333,False,0.0033,clips/accad/Male2_bvh/Male2_E14_BlockRightLow.json.gz
-Male2_E14_BodyCrossRight,accad,Male2_bvh,Body cross right,toma única,2.4333,False,0.022,clips/accad/Male2_bvh/Male2_E14_BodyCrossRight.json.gz
-Male2_E15_BlockLeftMiddle,accad,Male2_bvh,Block left middle,bloqueo;toma única,2.3,False,0.0377,clips/accad/Male2_bvh/Male2_E15_BlockLeftMiddle.json.gz
-Male2_E15_BodyJabRight,accad,Male2_bvh,Body jab right,puñetazo;toma única,1.7,False,0.0277,clips/accad/Male2_bvh/Male2_E15_BodyJabRight.json.gz
-Male2_E16_BlockRightMiddle,accad,Male2_bvh,Block right middle,bloqueo;toma única,2.5,False,-0.0402,clips/accad/Male2_bvh/Male2_E16_BlockRightMiddle.json.gz
-Male2_E16_BodyJabLeft,accad,Male2_bvh,Body jab left,puñetazo;toma única,2.5333,False,-0.0971,clips/accad/Male2_bvh/Male2_E16_BodyJabLeft.json.gz
-Male2_E17_BlockMiddleHigh,accad,Male2_bvh,Block middle high,bloqueo;toma única,2.5333,False,-0.0886,clips/accad/Male2_bvh/Male2_E17_BlockMiddleHigh.json.gz
-Male2_E18_BlockMiddleLow,accad,Male2_bvh,Block middle low,bloqueo;toma única,2.9667,False,-0.0343,clips/accad/Male2_bvh/Male2_E18_BlockMiddleLow.json.gz
-Male2_E19_DodgeLeft,accad,Male2_bvh,Dodge left,esquiva;toma única,2.5667,False,-0.0014,clips/accad/Male2_bvh/Male2_E19_DodgeLeft.json.gz
-Male2_E1_JabLeft,accad,Male2_bvh,Jab left,puñetazo;toma única,3.3333,False,-0.0476,clips/accad/Male2_bvh/Male2_E1_JabLeft.json.gz
-Male2_E1_TurnAroundRight,accad,Male2_bvh,Turn around right,giro;toma única,14.3333,False,-0.0708,clips/accad/Male2_bvh/Male2_E1_TurnAroundRight.json.gz
-Male2_E20_DodgeRight,accad,Male2_bvh,Dodge right,esquiva;toma única,2.8,False,0.0265,clips/accad/Male2_bvh/Male2_E20_DodgeRight.json.gz
+Male2_E11_BackfistLeft,accad,Male2_bvh,Backfist Left,toma única,2.3333,False,0.0014,clips/accad/Male2_bvh/Male2_E11_BackfistLeft.json.gz
+Male2_E11_BlockLeftHigh,accad,Male2_bvh,Block left high,bloqueo;toma única,2.7,False,-0.0323,clips/accad/Male2_bvh/Male2_E11_BlockLeftHigh.json.gz
+Male2_E12_BackfistRight,accad,Male2_bvh,Backfist Right,toma única,2.3667,False,-0.0201,clips/accad/Male2_bvh/Male2_E12_BackfistRight.json.gz
+Male2_E12_BlockLeftLow,accad,Male2_bvh,Block left low,bloqueo;toma única,2.4667,False,0.0234,clips/accad/Male2_bvh/Male2_E12_BlockLeftLow.json.gz
+Male2_E13_BlockRightHigh,accad,Male2_bvh,Block right high,bloqueo;toma única,3.1,False,-0.0241,clips/accad/Male2_bvh/Male2_E13_BlockRightHigh.json.gz
+Male2_E13_BodyCrossLeft,accad,Male2_bvh,Body cross left,toma única,2.1667,False,0.0178,clips/accad/Male2_bvh/Male2_E13_BodyCrossLeft.json.gz
+Male2_E14_BlockRightLow,accad,Male2_bvh,Block right low,bloqueo;toma única,2.9333,False,-0.0281,clips/accad/Male2_bvh/Male2_E14_BlockRightLow.json.gz
+Male2_E14_BodyCrossRight,accad,Male2_bvh,Body cross right,toma única,2.4333,False,0.0484,clips/accad/Male2_bvh/Male2_E14_BodyCrossRight.json.gz
+Male2_E15_BlockLeftMiddle,accad,Male2_bvh,Block left middle,bloqueo;toma única,2.3,False,-0.0236,clips/accad/Male2_bvh/Male2_E15_BlockLeftMiddle.json.gz
+Male2_E15_BodyJabRight,accad,Male2_bvh,Body jab right,puñetazo;toma única,1.7,False,0.1113,clips/accad/Male2_bvh/Male2_E15_BodyJabRight.json.gz
+Male2_E16_BlockRightMiddle,accad,Male2_bvh,Block right middle,bloqueo;toma única,2.5,False,-0.0469,clips/accad/Male2_bvh/Male2_E16_BlockRightMiddle.json.gz
+Male2_E16_BodyJabLeft,accad,Male2_bvh,Body jab left,puñetazo;toma única,2.5333,False,0.0723,clips/accad/Male2_bvh/Male2_E16_BodyJabLeft.json.gz
+Male2_E17_BlockMiddleHigh,accad,Male2_bvh,Block middle high,bloqueo;toma única,2.5333,False,-0.0442,clips/accad/Male2_bvh/Male2_E17_BlockMiddleHigh.json.gz
+Male2_E18_BlockMiddleLow,accad,Male2_bvh,Block middle low,bloqueo;toma única,2.9667,False,-0.0539,clips/accad/Male2_bvh/Male2_E18_BlockMiddleLow.json.gz
+Male2_E19_DodgeLeft,accad,Male2_bvh,Dodge left,esquiva;toma única,2.5667,False,0.046,clips/accad/Male2_bvh/Male2_E19_DodgeLeft.json.gz
+Male2_E1_JabLeft,accad,Male2_bvh,Jab left,puñetazo;toma única,3.3333,False,-0.0133,clips/accad/Male2_bvh/Male2_E1_JabLeft.json.gz
+Male2_E1_TurnAroundRight,accad,Male2_bvh,Turn around right,giro;toma única,14.3333,False,0.1684,clips/accad/Male2_bvh/Male2_E1_TurnAroundRight.json.gz
+Male2_E20_DodgeRight,accad,Male2_bvh,Dodge right,esquiva;toma única,2.8,False,0.0116,clips/accad/Male2_bvh/Male2_E20_DodgeRight.json.gz
 Male2_E21_DuckLeft,accad,Male2_bvh,Duck left,toma única,2.7333,False,0.6199,clips/accad/Male2_bvh/Male2_E21_DuckLeft.json.gz
 Male2_E22_DuckRight,accad,Male2_bvh,Duck right,toma única,2.5333,False,0.6463,clips/accad/Male2_bvh/Male2_E22_DuckRight.json.gz
-Male2_E2_JabRight,accad,Male2_bvh,Jab right,puñetazo;toma única,2.8333,False,0.0064,clips/accad/Male2_bvh/Male2_E2_JabRight.json.gz
-Male2_E2_TurnAroundLeft,accad,Male2_bvh,Turn around left,giro;toma única,13.0667,False,-0.2788,clips/accad/Male2_bvh/Male2_E2_TurnAroundLeft.json.gz
+Male2_E2_JabRight,accad,Male2_bvh,Jab right,puñetazo;toma única,2.8333,False,-0.003,clips/accad/Male2_bvh/Male2_E2_JabRight.json.gz
+Male2_E2_TurnAroundLeft,accad,Male2_bvh,Turn around left,giro;toma única,13.0667,False,0.0795,clips/accad/Male2_bvh/Male2_E2_TurnAroundLeft.json.gz
 Male2_E3_Advance,accad,Male2_bvh,Advance,toma única,6.1667,False,3.3989,clips/accad/Male2_bvh/Male2_E3_Advance.json.gz
-Male2_E3_CrossLeft,accad,Male2_bvh,Cross left,toma única,3.2667,False,-0.0145,clips/accad/Male2_bvh/Male2_E3_CrossLeft.json.gz
-Male2_E4_CrossRight,accad,Male2_bvh,Cross right,toma única,2.4333,False,0.0337,clips/accad/Male2_bvh/Male2_E4_CrossRight.json.gz
+Male2_E3_CrossLeft,accad,Male2_bvh,Cross left,toma única,3.2667,False,-0.0118,clips/accad/Male2_bvh/Male2_E3_CrossLeft.json.gz
+Male2_E4_CrossRight,accad,Male2_bvh,Cross right,toma única,2.4333,False,0.0069,clips/accad/Male2_bvh/Male2_E4_CrossRight.json.gz
 Male2_E4_QuickAdvance,accad,Male2_bvh,Quick advance,toma única,3.7333,False,3.757,clips/accad/Male2_bvh/Male2_E4_QuickAdvance.json.gz
-Male2_E5_HookLeft,accad,Male2_bvh,Hook left,puñetazo;toma única,2.7333,False,0.0267,clips/accad/Male2_bvh/Male2_E5_HookLeft.json.gz
+Male2_E5_HookLeft,accad,Male2_bvh,Hook left,puñetazo;toma única,2.7333,False,-0.0181,clips/accad/Male2_bvh/Male2_E5_HookLeft.json.gz
 Male2_E5_Retreat,accad,Male2_bvh,Retreat,toma única,7.7,False,2.7571,clips/accad/Male2_bvh/Male2_E5_Retreat.json.gz
-Male2_E6_HookRight,accad,Male2_bvh,Hook right,puñetazo;toma única,2.5667,False,0.0628,clips/accad/Male2_bvh/Male2_E6_HookRight.json.gz
+Male2_E6_HookRight,accad,Male2_bvh,Hook right,puñetazo;toma única,2.5667,False,-0.0278,clips/accad/Male2_bvh/Male2_E6_HookRight.json.gz
 Male2_E6_QuickRetreat,accad,Male2_bvh,Quick retreat,toma única,5.3667,False,4.192,clips/accad/Male2_bvh/Male2_E6_QuickRetreat.json.gz
 Male2_E7_SuperFastAdvance,accad,Male2_bvh,Super fast advance,rápido;toma única,4.2333,False,3.5094,clips/accad/Male2_bvh/Male2_E7_SuperFastAdvance.json.gz
-Male2_E7_UppercutLeft,accad,Male2_bvh,Uppercut Left,toma única,2.6,False,-0.0121,clips/accad/Male2_bvh/Male2_E7_UppercutLeft.json.gz
-Male2_E8_Bounce,accad,Male2_bvh,Bounce,toma única,7.5333,False,0.1773,clips/accad/Male2_bvh/Male2_E8_Bounce.json.gz
-Male2_E8_UppercutRight,accad,Male2_bvh,Uppercut Right,toma única,2.4667,False,-0.0047,clips/accad/Male2_bvh/Male2_E8_UppercutRight.json.gz
-Male2_E9_BodyHookLeft,accad,Male2_bvh,Body hook left,puñetazo;toma única,2.7333,False,0.0254,clips/accad/Male2_bvh/Male2_E9_BodyHookLeft.json.gz
+Male2_E7_UppercutLeft,accad,Male2_bvh,Uppercut Left,toma única,2.6,False,-0.0269,clips/accad/Male2_bvh/Male2_E7_UppercutLeft.json.gz
+Male2_E8_Bounce,accad,Male2_bvh,Bounce,toma única,7.5333,False,-0.2228,clips/accad/Male2_bvh/Male2_E8_Bounce.json.gz
+Male2_E8_UppercutRight,accad,Male2_bvh,Uppercut Right,toma única,2.4667,False,0.1097,clips/accad/Male2_bvh/Male2_E8_UppercutRight.json.gz
+Male2_E9_BodyHookLeft,accad,Male2_bvh,Body hook left,puñetazo;toma única,2.7333,False,-0.0283,clips/accad/Male2_bvh/Male2_E9_BodyHookLeft.json.gz
 Male2_E9_SideStepLeft,accad,Male2_bvh,Side step left,escalón;paso lateral;toma única,2.2667,False,0.6181,clips/accad/Male2_bvh/Male2_E9_SideStepLeft.json.gz
 Male2_Extended_1,accad,Male2_bvh,Extended_1,toma única,20.0667,False,0.6979,clips/accad/Male2_bvh/Male2_Extended_1.json.gz
 Male2_Extended_2,accad,Male2_bvh,Extended_2,toma única,17.7333,False,3.2482,clips/accad/Male2_bvh/Male2_Extended_2.json.gz
 Male2_Extended_3,accad,Male2_bvh,Extended_3,toma única,53.0,False,1.0114,clips/accad/Male2_bvh/Male2_Extended_3.json.gz
 Male2_Form_1,accad,Male2_bvh,Form_1,toma única,18.5,False,0.5325,clips/accad/Male2_bvh/Male2_Form_1.json.gz
-Male2_G10_RoundhouseLeadingLeft,accad,Male2_bvh,Side kick leading right,patada;toma única,2.6,False,-0.0577,clips/accad/Male2_bvh/Male2_G10_RoundhouseLeadingLeft.json.gz
-Male2_G11_RoundhouseLeadingRight,accad,Male2_bvh,Roundhouse Leading Right,toma única,3.3333,False,0.2106,clips/accad/Male2_bvh/Male2_G11_RoundhouseLeadingRight.json.gz
-Male2_G12_CrescentLeft,accad,Male2_bvh,Crescent Left,toma única,2.7667,False,0.0925,clips/accad/Male2_bvh/Male2_G12_CrescentLeft.json.gz
-Male2_G13_CrescentRight,accad,Male2_bvh,Crescent Right,toma única,2.6,False,-0.137,clips/accad/Male2_bvh/Male2_G13_CrescentRight.json.gz
-Male2_G14_RoundhouseBodyLeft,accad,Male2_bvh,Roundhouse Body Left,toma única,2.7333,False,0.0588,clips/accad/Male2_bvh/Male2_G14_RoundhouseBodyLeft.json.gz
-Male2_G15_RoundhouseBodyRight,accad,Male2_bvh,Roundhouse Body Right,toma única,2.7333,False,-0.0894,clips/accad/Male2_bvh/Male2_G15_RoundhouseBodyRight.json.gz
-Male2_G16_DoubleKick,accad,Male2_bvh,Spinning back kick,patada;toma única,3.9667,False,-0.0312,clips/accad/Male2_bvh/Male2_G16_DoubleKick.json.gz
+Male2_G10_RoundhouseLeadingLeft,accad,Male2_bvh,Side kick leading right,patada;toma única,2.6,False,-0.0458,clips/accad/Male2_bvh/Male2_G10_RoundhouseLeadingLeft.json.gz
+Male2_G11_RoundhouseLeadingRight,accad,Male2_bvh,Roundhouse Leading Right,toma única,3.3333,False,0.0789,clips/accad/Male2_bvh/Male2_G11_RoundhouseLeadingRight.json.gz
+Male2_G12_CrescentLeft,accad,Male2_bvh,Crescent Left,toma única,2.7667,False,0.0565,clips/accad/Male2_bvh/Male2_G12_CrescentLeft.json.gz
+Male2_G13_CrescentRight,accad,Male2_bvh,Crescent Right,toma única,2.6,False,0.0105,clips/accad/Male2_bvh/Male2_G13_CrescentRight.json.gz
+Male2_G14_RoundhouseBodyLeft,accad,Male2_bvh,Roundhouse Body Left,toma única,2.7333,False,0.0107,clips/accad/Male2_bvh/Male2_G14_RoundhouseBodyLeft.json.gz
+Male2_G15_RoundhouseBodyRight,accad,Male2_bvh,Roundhouse Body Right,toma única,2.7333,False,-0.0464,clips/accad/Male2_bvh/Male2_G15_RoundhouseBodyRight.json.gz
+Male2_G16_DoubleKick,accad,Male2_bvh,Spinning back kick,patada;toma única,3.9667,False,0.1719,clips/accad/Male2_bvh/Male2_G16_DoubleKick.json.gz
 Male2_G17_PushKickLeft,accad,Male2_bvh,Back kick,patada;toma única,4.5333,False,0.7379,clips/accad/Male2_bvh/Male2_G17_PushKickLeft.json.gz
 Male2_G18_PushKickRight,accad,Male2_bvh,Axe kick,patada;toma única,2.9,False,0.7537,clips/accad/Male2_bvh/Male2_G18_PushKickRight.json.gz
 Male2_G19_ReverseSpinCrescentLeft,accad,Male2_bvh,Reverse Spin Crescent Left,toma única,3.1667,False,0.4814,clips/accad/Male2_bvh/Male2_G19_ReverseSpinCrescentLeft.json.gz
-Male2_G1_SidekickLeadingLeft,accad,Male2_bvh,Male 2 extended 1 (boxing),boxeo;caja;toma única,2.8,False,-0.1969,clips/accad/Male2_bvh/Male2_G1_SidekickLeadingLeft.json.gz
-Male2_G20_ReverseSpinCrescentRight,accad,Male2_bvh,Reverse Spin Crescent Right,toma única,2.8333,False,-0.2073,clips/accad/Male2_bvh/Male2_G20_ReverseSpinCrescentRight.json.gz
-Male2_G2_FrontKick,accad,Male2_bvh,Male 2 extended 2,toma única,2.3,False,0.2462,clips/accad/Male2_bvh/Male2_G2_FrontKick.json.gz
-Male2_G3_SidekickLeadingRight,accad,Male2_bvh,Male 2 extended 3,toma única,1.9667,False,0.1429,clips/accad/Male2_bvh/Male2_G3_SidekickLeadingRight.json.gz
-Male2_G4_SpinningBackKick,accad,Male2_bvh,Male 2 form 1,toma única,2.7333,False,0.0329,clips/accad/Male2_bvh/Male2_G4_SpinningBackKick.json.gz
-Male2_G5_BackKick,accad,Male2_bvh,Side kick leading left,patada;toma única,2.2667,False,-0.0293,clips/accad/Male2_bvh/Male2_G5_BackKick.json.gz
+Male2_G1_SidekickLeadingLeft,accad,Male2_bvh,Male 2 extended 1 (boxing),boxeo;caja;toma única,2.8,False,0.0538,clips/accad/Male2_bvh/Male2_G1_SidekickLeadingLeft.json.gz
+Male2_G20_ReverseSpinCrescentRight,accad,Male2_bvh,Reverse Spin Crescent Right,toma única,2.8333,False,-0.0892,clips/accad/Male2_bvh/Male2_G20_ReverseSpinCrescentRight.json.gz
+Male2_G2_FrontKick,accad,Male2_bvh,Male 2 extended 2,toma única,2.3,False,0.1095,clips/accad/Male2_bvh/Male2_G2_FrontKick.json.gz
+Male2_G3_SidekickLeadingRight,accad,Male2_bvh,Male 2 extended 3,toma única,1.9667,False,0.1439,clips/accad/Male2_bvh/Male2_G3_SidekickLeadingRight.json.gz
+Male2_G4_SpinningBackKick,accad,Male2_bvh,Male 2 form 1,toma única,2.7333,False,0.3431,clips/accad/Male2_bvh/Male2_G4_SpinningBackKick.json.gz
+Male2_G5_BackKick,accad,Male2_bvh,Side kick leading left,patada;toma única,2.2667,False,-0.0193,clips/accad/Male2_bvh/Male2_G5_BackKick.json.gz
 Male2_G6_AxeKick,accad,Male2_bvh,Front kick,patada;toma única,2.9,False,0.625,clips/accad/Male2_bvh/Male2_G6_AxeKick.json.gz
-Male2_G7_Capoeira,accad,Male2_bvh,Capoeira,toma única,2.3667,False,-0.0288,clips/accad/Male2_bvh/Male2_G7_Capoeira.json.gz
-Male2_G8_RoundhouseLeft,accad,Male2_bvh,Roundhouse Left,toma única,2.5667,False,0.0267,clips/accad/Male2_bvh/Male2_G8_RoundhouseLeft.json.gz
-Male2_G9_RoundhouseRight,accad,Male2_bvh,Roundhouse Right,toma única,1.8,False,-0.1375,clips/accad/Male2_bvh/Male2_G9_RoundhouseRight.json.gz
-Male2_G9_RoundhouseRightT2,accad,Male2_bvh,Roundhouse Right T2,toma única,2.8,False,-0.0711,clips/accad/Male2_bvh/Male2_G9_RoundhouseRightT2.json.gz
+Male2_G7_Capoeira,accad,Male2_bvh,Capoeira,toma única,2.3667,False,0.1504,clips/accad/Male2_bvh/Male2_G7_Capoeira.json.gz
+Male2_G8_RoundhouseLeft,accad,Male2_bvh,Roundhouse Left,toma única,2.5667,False,0.0855,clips/accad/Male2_bvh/Male2_G8_RoundhouseLeft.json.gz
+Male2_G9_RoundhouseRight,accad,Male2_bvh,Roundhouse Right,toma única,1.8,False,0.0826,clips/accad/Male2_bvh/Male2_G9_RoundhouseRight.json.gz
+Male2_G9_RoundhouseRightT2,accad,Male2_bvh,Roundhouse Right T2,toma única,2.8,False,-0.109,clips/accad/Male2_bvh/Male2_G9_RoundhouseRightT2.json.gz
 agacharse_esquivar,cmu,combate,Se agacha para esquivar algo que viene volando y se levanta,combate;toma única,3.0,False,0.0943,clips/cmu/seleccion/agacharse_esquivar.json
 arrancar_correr,cmu,locomocion,"De parado a carrera (~3,8 m/s)",correr;locomocion;toma única,1.95,False,3.6442,clips/cmu/seleccion/arrancar_correr.json
 arrancar_correr_arma_baja,cmu,combate,De parado a carrera con arma baja en la derecha,combate;correr;toma única,1.95,False,3.6442,clips/cmu/seleccion/arrancar_correr_arma_baja.json
