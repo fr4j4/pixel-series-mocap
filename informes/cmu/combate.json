@@ -1,0 +1,853 @@
+{
+ "correr_arma_baja": {
+  "repaired_frames": {},
+  "rate": 1.115,
+  "speed_mps": 3.795,
+  "frames": 40,
+  "seam_sum_deg": 83.2,
+  "seam_max_deg": 13.7,
+  "clamped_deg": {
+   "UpperChest": 8.02,
+   "LeftLowerArm": 4.36,
+   "LeftHand": 0.05,
+   "RightLowerArm": 1.43,
+   "RightHand": 15.61,
+   "LeftUpperLeg": 0.06,
+   "LeftLowerLeg": 0.43,
+   "LeftFoot": 2.97,
+   "LeftToes": 10.95,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 12.26,
+   "RightToes": 15.59
+  },
+  "warnings": [
+   "RightFoot: 1 picos aislados"
+  ],
+  "skate_mm": {
+   "L": 1.3,
+   "R": 1.4
+  },
+  "hips_dy_cm": 1.67,
+  "max_ang_speed": {
+   "LeftLowerLeg": 726,
+   "LeftFoot": 688,
+   "RightLowerLeg": 685,
+   "RightFoot": 639,
+   "RightUpperLeg": 489
+  }
+ },
+ "arrancar_correr_arma_baja": {
+  "repaired_frames": {
+   "LeftFoot": 10,
+   "RightFoot": 18,
+   "RightToes": 12
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 117,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 6.4,
+   "UpperChest": 2.49,
+   "Neck": 5.46,
+   "Head": 8.53,
+   "LeftLowerArm": 2.1,
+   "LeftHand": 17.81,
+   "RightLowerArm": 4.06,
+   "RightHand": 5.7,
+   "LeftUpperLeg": 8.87,
+   "LeftLowerLeg": 0.43,
+   "LeftFoot": 14.46,
+   "LeftToes": 13.3,
+   "RightUpperLeg": 1.19,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 13.08,
+   "RightToes": 15.01
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 2.5,
+   "R": 1.9
+  },
+  "hips_dy_cm": 0.99,
+  "max_ang_speed": {
+   "RightLowerLeg": 759,
+   "RightUpperLeg": 694,
+   "LeftUpperLeg": 639,
+   "LeftLowerLeg": 623,
+   "RightFoot": 549
+  }
+ },
+ "frenar_correr_arma_baja": {
+  "repaired_frames": {
+   "RightToes": 2
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 150,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 7.29,
+   "UpperChest": 2.62,
+   "Head": 9.47,
+   "LeftUpperArm": 4.4,
+   "LeftLowerArm": 2.38,
+   "LeftHand": 9.74,
+   "RightLowerArm": 3.7,
+   "RightHand": 2.52,
+   "LeftLowerLeg": 0.44,
+   "LeftFoot": 3.04,
+   "LeftToes": 10.3,
+   "RightUpperLeg": 4.21,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 5.29,
+   "RightToes": 7.37
+  },
+  "warnings": [
+   "LeftLowerLeg: 1 picos aislados",
+   "pie L: patina 5.9 mm"
+  ],
+  "skate_mm": {
+   "L": 5.9,
+   "R": 1.8
+  },
+  "hips_dy_cm": 1.83,
+  "max_ang_speed": {
+   "RightLowerLeg": 777,
+   "RightUpperLeg": 588,
+   "LeftLowerLeg": 576,
+   "LeftUpperArm": 568,
+   "LeftUpperLeg": 528
+  }
+ },
+ "frenado_brusco_arma_baja": {
+  "repaired_frames": {},
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 108,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "UpperChest": 4.47,
+   "Head": 1.21,
+   "LeftLowerArm": 3.39,
+   "LeftHand": 0.71,
+   "RightLowerArm": 4.65,
+   "RightHand": 0.56,
+   "LeftLowerLeg": 0.42,
+   "LeftFoot": 7.11,
+   "LeftToes": 13.88,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 0.07,
+   "RightToes": 11.08
+  },
+  "warnings": [
+   "RightUpperLeg: 1 picos aislados",
+   "RightLowerLeg: 1 picos aislados",
+   "pie R: patina 5.5 mm"
+  ],
+  "skate_mm": {
+   "L": 2.8,
+   "R": 5.5
+  },
+  "hips_dy_cm": 1.26,
+  "max_ang_speed": {
+   "LeftLowerLeg": 553,
+   "RightLowerLeg": 534,
+   "RightFoot": 478,
+   "RightToes": 462,
+   "LeftFoot": 406
+  }
+ },
+ "guardia_espera": {
+  "repaired_frames": {},
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 300,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 5.37,
+   "UpperChest": 7.44,
+   "Neck": 5.88,
+   "Head": 13.18,
+   "LeftLowerArm": 1.12,
+   "LeftHand": 0.22,
+   "RightLowerArm": 0.7,
+   "RightHand": 0.36,
+   "LeftLowerLeg": 0.37,
+   "LeftFoot": 5.06,
+   "LeftToes": 13.84,
+   "RightLowerLeg": 0.41,
+   "RightFoot": 6.63,
+   "RightToes": 14.11
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 0.0,
+   "R": 0.0
+  },
+  "hips_dy_cm": 0.38,
+  "max_ang_speed": {
+   "RightLowerLeg": 195,
+   "Neck": 177,
+   "RightFoot": 168,
+   "LeftLowerLeg": 152,
+   "LeftUpperArm": 141
+  }
+ },
+ "espera_relajada": {
+  "repaired_frames": {},
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 450,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 2.9,
+   "Head": 16.08,
+   "LeftLowerArm": 2.18,
+   "LeftHand": 0.66,
+   "RightLowerArm": 2.1,
+   "RightHand": 0.98,
+   "LeftLowerLeg": 0.44,
+   "LeftFoot": 14.04,
+   "LeftToes": 11.95,
+   "RightLowerLeg": 0.45,
+   "RightFoot": 8.37,
+   "RightToes": 8.62
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 0.0,
+   "R": 0.0
+  },
+  "hips_dy_cm": 0.25,
+  "max_ang_speed": {
+   "RightLowerLeg": 156,
+   "Neck": 151,
+   "LeftLowerLeg": 148,
+   "RightUpperLeg": 140,
+   "LeftUpperArm": 135
+  }
+ },
+ "retroceder": {
+  "repaired_frames": {},
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 174,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "UpperChest": 4.53,
+   "Neck": 2.83,
+   "LeftLowerArm": 6.05,
+   "LeftHand": 9.0,
+   "RightLowerArm": 7.03,
+   "RightHand": 12.43,
+   "LeftLowerLeg": 0.43,
+   "LeftFoot": 11.88,
+   "LeftToes": 10.92,
+   "RightUpperLeg": 10.58,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 26.44,
+   "RightToes": 9.27
+  },
+  "warnings": [
+   "LeftUpperLeg: 2 picos aislados",
+   "LeftLowerLeg: 1650°/s > 900",
+   "LeftLowerLeg: 2 picos aislados",
+   "LeftFoot: 2 picos aislados",
+   "RightLowerLeg: 1335°/s > 900",
+   "RightLowerLeg: 1 picos aislados",
+   "RightFoot: 1 picos aislados",
+   "pie L: patina 5.7 mm"
+  ],
+  "skate_mm": {
+   "L": 5.7,
+   "R": 5.0
+  },
+  "hips_dy_cm": 0.81,
+  "max_ang_speed": {
+   "LeftLowerLeg": 1650,
+   "RightLowerLeg": 1335,
+   "LeftUpperLeg": 759,
+   "LeftFoot": 497,
+   "RightUpperLeg": 496
+  }
+ },
+ "caer_rodillas_desplomarse": {
+  "repaired_frames": {
+   "RightToes": 2
+  },
+  "rate": 1.3,
+  "speed_mps": null,
+  "frames": 162,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 24.21,
+   "Chest": 0.88,
+   "UpperChest": 8.06,
+   "Neck": 21.81,
+   "Head": 14.02,
+   "LeftLowerArm": 11.84,
+   "LeftHand": 128.48,
+   "RightLowerArm": 8.65,
+   "RightHand": 44.22,
+   "LeftUpperLeg": 30.26,
+   "LeftLowerLeg": 1.29,
+   "LeftFoot": 14.8,
+   "LeftToes": 19.58,
+   "RightUpperLeg": 65.5,
+   "RightLowerLeg": 1.37,
+   "RightFoot": 26.32,
+   "RightToes": 15.05
+  },
+  "warnings": [
+   "LeftHand: 3397°/s > 1500",
+   "LeftHand: 3 picos aislados",
+   "RightFoot: 2 picos aislados",
+   "RightToes: 1721°/s > 900",
+   "salto vertical de cadera"
+  ],
+  "skate_mm": {
+   "L": 2.9,
+   "R": 3.5
+  },
+  "hips_dy_cm": 4.04,
+  "max_ang_speed": {
+   "LeftHand": 3397,
+   "RightToes": 1721,
+   "LeftLowerArm": 1097,
+   "RightUpperArm": 775,
+   "LeftToes": 664
+  }
+ },
+ "caer_de_espaldas": {
+  "repaired_frames": {
+   "Spine": 12
+  },
+  "rate": 1.6,
+  "speed_mps": null,
+  "frames": 131,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 47.41,
+   "Chest": 10.1,
+   "UpperChest": 7.69,
+   "Neck": 17.24,
+   "Head": 18.6,
+   "LeftLowerArm": 5.02,
+   "LeftHand": 56.61,
+   "RightLowerArm": 2.16,
+   "RightHand": 23.03,
+   "LeftUpperLeg": 48.76,
+   "LeftLowerLeg": 11.76,
+   "LeftFoot": 7.65,
+   "LeftToes": 19.6,
+   "RightUpperLeg": 81.9,
+   "RightLowerLeg": 12.37,
+   "RightFoot": 16.33,
+   "RightToes": 18.61
+  },
+  "warnings": [
+   "LeftUpperArm: 1153°/s > 900",
+   "LeftLowerLeg: 1 picos aislados",
+   "salto vertical de cadera"
+  ],
+  "skate_mm": {
+   "L": 2.8,
+   "R": 0.0
+  },
+  "hips_dy_cm": 5.7,
+  "max_ang_speed": {
+   "LeftUpperArm": 1153,
+   "LeftLowerLeg": 714,
+   "RightUpperLeg": 644,
+   "LeftLowerArm": 634,
+   "LeftHand": 577
+  }
+ },
+ "bajar_a_rodilla": {
+  "repaired_frames": {},
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 60,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 24.76,
+   "Chest": 0.98,
+   "UpperChest": 8.2,
+   "Neck": 21.85,
+   "Head": 3.72,
+   "LeftLowerArm": 1.98,
+   "LeftHand": 0.25,
+   "RightLowerArm": 2.92,
+   "RightHand": 12.87,
+   "LeftUpperLeg": 30.46,
+   "LeftLowerLeg": 1.31,
+   "LeftFoot": 12.84,
+   "LeftToes": 17.2,
+   "RightUpperLeg": 66.53,
+   "RightLowerLeg": 1.38,
+   "RightFoot": 19.17,
+   "RightToes": 15.3
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 1.1,
+   "R": 1.4
+  },
+  "hips_dy_cm": 3.23,
+  "max_ang_speed": {
+   "RightUpperArm": 520,
+   "LeftLowerLeg": 464,
+   "RightLowerArm": 355,
+   "RightLowerLeg": 323,
+   "Neck": 302
+  }
+ },
+ "levantarse_de_rodilla": {
+  "repaired_frames": {
+   "RightToes": 1
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 60,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 24.7,
+   "Chest": 0.93,
+   "UpperChest": 8.24,
+   "Neck": 21.84,
+   "Head": 3.71,
+   "LeftLowerArm": 2.01,
+   "LeftHand": 0.27,
+   "RightLowerArm": 2.94,
+   "RightHand": 13.08,
+   "LeftUpperLeg": 30.54,
+   "LeftLowerLeg": 1.31,
+   "LeftFoot": 12.78,
+   "LeftToes": 17.67,
+   "RightUpperLeg": 66.35,
+   "RightLowerLeg": 1.39,
+   "RightFoot": 20.77,
+   "RightToes": 15.36
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 1.1,
+   "R": 0.9
+  },
+  "hips_dy_cm": 3.13,
+  "max_ang_speed": {
+   "RightUpperArm": 481,
+   "LeftLowerLeg": 466,
+   "RightLowerArm": 350,
+   "RightLowerLeg": 326,
+   "LeftUpperArm": 307
+  }
+ },
+ "agacharse_esquivar": {
+  "repaired_frames": {},
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 180,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 35.53,
+   "Chest": 6.05,
+   "UpperChest": 12.2,
+   "Neck": 21.59,
+   "Head": 17.5,
+   "LeftLowerArm": 4.92,
+   "LeftHand": 36.33,
+   "RightLowerArm": 5.07,
+   "RightHand": 0.48,
+   "LeftUpperLeg": 32.79,
+   "LeftLowerLeg": 0.82,
+   "LeftFoot": 17.63,
+   "LeftToes": 16.22,
+   "RightUpperLeg": 37.0,
+   "RightLowerLeg": 0.65,
+   "RightFoot": 9.38,
+   "RightToes": 11.51
+  },
+  "warnings": [
+   "Neck: 530°/s > 500",
+   "LeftUpperLeg: fuera de límite 2.2°",
+   "LeftFoot: fuera de límite 1.2°",
+   "RightUpperLeg: fuera de límite 1.5°"
+  ],
+  "skate_mm": {
+   "L": 2.5,
+   "R": 2.9
+  },
+  "hips_dy_cm": 2.87,
+  "max_ang_speed": {
+   "LeftToes": 680,
+   "Neck": 530,
+   "LeftUpperArm": 464,
+   "RightUpperArm": 439,
+   "LeftLowerLeg": 367
+  }
+ },
+ "patada_frontal": {
+  "repaired_frames": {
+   "RightLowerLeg": 18
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 96,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 9.84,
+   "Chest": 2.22,
+   "UpperChest": 5.48,
+   "LeftLowerArm": 1.46,
+   "LeftHand": 0.4,
+   "RightLowerArm": 4.01,
+   "RightHand": 8.73,
+   "LeftUpperLeg": 2.54,
+   "LeftLowerLeg": 0.39,
+   "LeftFoot": 25.34,
+   "LeftToes": 12.51,
+   "RightUpperLeg": 43.76,
+   "RightLowerLeg": 0.52,
+   "RightFoot": 21.68,
+   "RightToes": 15.9
+  },
+  "warnings": [
+   "RightUpperLeg: 970°/s > 900",
+   "LeftUpperLeg: fuera de límite 1.0°"
+  ],
+  "skate_mm": {
+   "L": 1.0,
+   "R": 0.7
+  },
+  "hips_dy_cm": 1.33,
+  "max_ang_speed": {
+   "RightUpperLeg": 970,
+   "RightFoot": 592,
+   "RightLowerLeg": 584,
+   "LeftUpperLeg": 437,
+   "LeftToes": 419
+  }
+ },
+ "patada_circular": {
+  "repaired_frames": {
+   "RightLowerLeg": 10
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 102,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 12.35,
+   "Chest": 4.6,
+   "UpperChest": 11.63,
+   "Neck": 6.59,
+   "LeftLowerArm": 1.54,
+   "LeftHand": 0.17,
+   "RightLowerArm": 6.67,
+   "RightHand": 25.13,
+   "LeftUpperLeg": 4.98,
+   "LeftLowerLeg": 0.45,
+   "LeftFoot": 21.53,
+   "LeftToes": 10.1,
+   "RightUpperLeg": 60.75,
+   "RightLowerLeg": 9.77,
+   "RightFoot": 21.19,
+   "RightToes": 17.13
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 1.0,
+   "R": 1.2
+  },
+  "hips_dy_cm": 1.75,
+  "max_ang_speed": {
+   "RightUpperLeg": 701,
+   "RightFoot": 561,
+   "RightLowerLeg": 537,
+   "LeftLowerLeg": 492,
+   "Hips": 373
+  }
+ },
+ "salto_patada": {
+  "repaired_frames": {
+   "LeftFoot": 6,
+   "LeftToes": 8,
+   "RightToes": 17
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 168,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 9.2,
+   "Chest": 5.56,
+   "UpperChest": 7.74,
+   "Neck": 14.41,
+   "LeftUpperArm": 19.9,
+   "LeftLowerArm": 2.2,
+   "LeftHand": 23.04,
+   "RightUpperArm": 0.74,
+   "RightLowerArm": 2.88,
+   "RightHand": 20.12,
+   "LeftUpperLeg": 38.62,
+   "LeftLowerLeg": 0.44,
+   "LeftFoot": 34.02,
+   "LeftToes": 15.51,
+   "RightUpperLeg": 20.17,
+   "RightLowerLeg": 2.5,
+   "RightFoot": 29.45,
+   "RightToes": 17.89
+  },
+  "warnings": [
+   "Hips: 500°/s > 500",
+   "LeftUpperArm: 935°/s > 900",
+   "LeftLowerLeg: 1 picos aislados",
+   "pie L: patina 5.1 mm"
+  ],
+  "skate_mm": {
+   "L": 5.1,
+   "R": 2.4
+  },
+  "hips_dy_cm": 3.24,
+  "max_ang_speed": {
+   "LeftUpperArm": 935,
+   "RightUpperArm": 842,
+   "RightLowerLeg": 622,
+   "LeftLowerLeg": 605,
+   "LeftFoot": 579
+  }
+ },
+ "lanzar_izquierda": {
+  "repaired_frames": {
+   "LeftLowerLeg": 8,
+   "LeftToes": 15
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 132,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 1.36,
+   "UpperChest": 19.94,
+   "Neck": 8.93,
+   "Head": 9.94,
+   "LeftLowerArm": 15.07,
+   "LeftHand": 34.17,
+   "RightLowerArm": 7.31,
+   "RightHand": 34.75,
+   "LeftLowerLeg": 10.55,
+   "LeftFoot": 37.09,
+   "LeftToes": 11.87,
+   "RightLowerLeg": 0.44,
+   "RightFoot": 34.21,
+   "RightToes": 17.31
+  },
+  "warnings": [
+   "LeftLowerLeg: 1 picos aislados",
+   "RightLowerLeg: 1 picos aislados",
+   "salto vertical de cadera"
+  ],
+  "skate_mm": {
+   "L": 0.9,
+   "R": 2.4
+  },
+  "hips_dy_cm": 3.02,
+  "max_ang_speed": {
+   "RightLowerLeg": 887,
+   "LeftUpperArm": 823,
+   "LeftLowerArm": 790,
+   "LeftUpperLeg": 745,
+   "RightUpperArm": 575
+  }
+ },
+ "estocada_avance": {
+  "repaired_frames": {},
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 144,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "UpperChest": 7.14,
+   "Head": 13.4,
+   "LeftUpperArm": 0.85,
+   "LeftLowerArm": 3.97,
+   "LeftHand": 0.72,
+   "RightLowerArm": 1.71,
+   "RightHand": 0.36,
+   "LeftLowerLeg": 0.42,
+   "LeftFoot": 12.43,
+   "LeftToes": 12.04,
+   "RightLowerLeg": 0.4,
+   "RightFoot": 16.51,
+   "RightToes": 21.99
+  },
+  "warnings": [
+   "RightUpperLeg: 1 picos aislados",
+   "RightLowerLeg: 1070°/s > 900",
+   "RightLowerLeg: 2 picos aislados",
+   "RightFoot: 1 picos aislados",
+   "pie R: patina 6.0 mm"
+  ],
+  "skate_mm": {
+   "L": 1.5,
+   "R": 6.0
+  },
+  "hips_dy_cm": 1.47,
+  "max_ang_speed": {
+   "RightLowerLeg": 1070,
+   "LeftLowerArm": 569,
+   "RightUpperLeg": 566,
+   "LeftLowerLeg": 436,
+   "RightToes": 415
+  }
+ },
+ "paso_lateral_lento": {
+  "repaired_frames": {
+   "RightToes": 5
+  },
+  "rate": 0.7,
+  "speed_mps": null,
+  "frames": 103,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 0.76,
+   "LeftShoulder": 4.95,
+   "LeftUpperArm": 2.71,
+   "LeftLowerArm": 2.01,
+   "LeftHand": 0.2,
+   "RightShoulder": 14.58,
+   "RightUpperArm": 8.76,
+   "RightLowerArm": 1.98,
+   "RightHand": 0.03,
+   "LeftLowerLeg": 0.42,
+   "LeftFoot": 10.1,
+   "LeftToes": 16.9,
+   "RightUpperLeg": 3.22,
+   "RightLowerLeg": 0.44,
+   "RightFoot": 25.07,
+   "RightToes": 22.84
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 4.9,
+   "R": 3.3
+  },
+  "hips_dy_cm": 0.78,
+  "max_ang_speed": {
+   "RightLowerLeg": 621,
+   "LeftFoot": 405,
+   "RightFoot": 362,
+   "RightUpperLeg": 346,
+   "LeftUpperLeg": 218
+  }
+ },
+ "lanzarse_de_bruces": {
+  "repaired_frames": {
+   "LeftUpperArm": 2,
+   "LeftLowerArm": 3,
+   "LeftToes": 3,
+   "RightFoot": 8
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 180,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 18.49,
+   "Chest": 3.21,
+   "UpperChest": 9.87,
+   "Neck": 10.54,
+   "Head": 1.79,
+   "LeftUpperArm": 21.28,
+   "LeftLowerArm": 2.57,
+   "LeftHand": 10.53,
+   "RightUpperArm": 31.81,
+   "RightLowerArm": 11.31,
+   "RightHand": 11.3,
+   "LeftLowerLeg": 0.44,
+   "LeftFoot": 13.8,
+   "LeftToes": 15.02,
+   "RightUpperLeg": 19.58,
+   "RightLowerLeg": 5.79,
+   "RightFoot": 24.79,
+   "RightToes": 15.82
+  },
+  "warnings": [
+   "LeftUpperArm: 983°/s > 900",
+   "salto vertical de cadera"
+  ],
+  "skate_mm": {
+   "L": 1.4,
+   "R": 0.9
+  },
+  "hips_dy_cm": 7.75,
+  "max_ang_speed": {
+   "LeftUpperArm": 983,
+   "RightUpperArm": 894,
+   "LeftFoot": 818,
+   "RightFoot": 711,
+   "RightUpperLeg": 705
+  }
+ },
+ "esgrima_ataques": {
+  "repaired_frames": {
+   "LeftToes": 11,
+   "RightToes": 24
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 330,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 6.7,
+   "Chest": 0.04,
+   "UpperChest": 1.01,
+   "Neck": 11.18,
+   "LeftLowerArm": 1.45,
+   "LeftHand": 13.6,
+   "RightUpperArm": 19.97,
+   "RightLowerArm": 2.26,
+   "RightHand": 35.76,
+   "LeftLowerLeg": 0.43,
+   "LeftFoot": 13.6,
+   "LeftToes": 13.97,
+   "RightLowerLeg": 0.41,
+   "RightFoot": 21.2,
+   "RightToes": 9.11
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 0.0,
+   "R": 0.0
+  },
+  "hips_dy_cm": 0.98,
+  "max_ang_speed": {
+   "RightUpperArm": 351,
+   "LeftUpperArm": 254,
+   "RightLowerLeg": 172,
+   "RightLowerArm": 166,
+   "LeftLowerLeg": 162
+  }
+ }
+}

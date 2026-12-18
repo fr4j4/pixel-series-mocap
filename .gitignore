@@ -1,0 +1,8 @@
+# crudos y videos nunca van al repo
+*.amc
+*.asf
+*.bvh
+*.zip
+*.mp4
+*.glb
+__pycache__/

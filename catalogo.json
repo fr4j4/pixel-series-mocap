@@ -1,0 +1,961 @@
+{
+ "schema": "pixel-series-mocap-catalogo",
+ "version": 1,
+ "esqueleto": "generador de personajes: 53 huesos humanoides, nombres tipo VRM/Unity, Y arriba, frente +Z, metros, 60 fps",
+ "formato_clip": "character-motion-clip v1 (ver docs/FORMATO.md)",
+ "total": 33,
+ "clips": [
+  {
+   "id": "correr_arma_baja",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "35_22.amc",
+   "recorte": null,
+   "velocidad_mps": 3.8,
+   "descripcion": "Carrera con un arma baja en la mano derecha: el brazo derecho bracea un 35 %",
+   "etiquetas": [
+    "arma en mano",
+    "ciclo",
+    "combate",
+    "correr"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 2.53,
+   "duracion_s": 0.6667,
+   "cuadros": 40,
+   "archivo": "clips/cmu/correr_arma_baja.json",
+   "archivo_en_sitio": "clips/cmu/correr_arma_baja_sitio.json",
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "RightFoot: 1 picos aislados"
+   ]
+  },
+  {
+   "id": "arrancar_correr_arma_baja",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "104_53.amc",
+   "recorte": [
+    0.3,
+    2.25
+   ],
+   "velocidad_mps": null,
+   "descripcion": "De parado a carrera con arma baja en la derecha",
+   "etiquetas": [
+    "arma en mano",
+    "arranque",
+    "combate",
+    "correr",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 3.6442,
+   "duracion_s": 1.95,
+   "cuadros": 117,
+   "archivo": "clips/cmu/arrancar_correr_arma_baja.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "frenar_correr_arma_baja",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "104_56.amc",
+   "recorte": [
+    0.5,
+    3.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "De carrera a parado con arma baja en la derecha",
+   "etiquetas": [
+    "arma en mano",
+    "combate",
+    "correr",
+    "frenada",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 2.4947,
+   "duracion_s": 2.5,
+   "cuadros": 150,
+   "archivo": "clips/cmu/frenar_correr_arma_baja.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "LeftLowerLeg: 1 picos aislados",
+    "pie L: patina 5.9 mm"
+   ]
+  },
+  {
+   "id": "frenado_brusco_arma_baja",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "16_08.amc",
+   "recorte": [
+    0.2,
+    2.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Frenada brusca desde carrera, arma baja en la derecha",
+   "etiquetas": [
+    "arma en mano",
+    "combate",
+    "frenada",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 2.391,
+   "duracion_s": 1.8,
+   "cuadros": 108,
+   "archivo": "clips/cmu/frenado_brusco_arma_baja.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "RightUpperLeg: 1 picos aislados",
+    "RightLowerLeg: 1 picos aislados",
+    "pie R: patina 5.5 mm"
+   ]
+  },
+  {
+   "id": "guardia_espera",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "77_03.amc",
+   "recorte": [
+    3.0,
+    8.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Postura lista, rodillas flexionadas, pequeños cambios de peso",
+   "etiquetas": [
+    "combate",
+    "espera",
+    "guardia",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.084,
+   "duracion_s": 5.0,
+   "cuadros": 300,
+   "archivo": "clips/cmu/guardia_espera.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "espera_relajada",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "139_02.amc",
+   "recorte": [
+    0.0,
+    7.5
+   ],
+   "velocidad_mps": null,
+   "descripcion": "De pie relajado, cambia el peso de pierna",
+   "etiquetas": [
+    "combate",
+    "espera",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": -0.0154,
+   "duracion_s": 7.5,
+   "cuadros": 450,
+   "archivo": "clips/cmu/espera_relajada.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "retroceder",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "76_11.amc",
+   "recorte": [
+    0.5,
+    3.4
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Pasos largos y rápidos hacia atrás, mirando al frente",
+   "etiquetas": [
+    "combate",
+    "retroceso",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": -2.2136,
+   "duracion_s": 2.9,
+   "cuadros": 174,
+   "archivo": "clips/cmu/retroceder.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "LeftUpperLeg: 2 picos aislados",
+    "LeftLowerLeg: 1650°/s > 900",
+    "LeftLowerLeg: 2 picos aislados",
+    "LeftFoot: 2 picos aislados",
+    "RightLowerLeg: 1335°/s > 900",
+    "RightLowerLeg: 1 picos aislados",
+    "RightFoot: 1 picos aislados",
+    "pie L: patina 5.7 mm"
+   ]
+  },
+  {
+   "id": "caer_rodillas_desplomarse",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "77_16.amc",
+   "recorte": [
+    0.8,
+    4.3
+   ],
+   "velocidad_mps": null,
+   "descripcion": "De pie, cae de rodillas, torso adelante y se desploma boca abajo (levantarse leído al revés, 1,3x)",
+   "etiquetas": [
+    "caída",
+    "combate",
+    "rodilla",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.5065,
+   "duracion_s": 2.7,
+   "cuadros": 162,
+   "archivo": "clips/cmu/caer_rodillas_desplomarse.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "LeftHand: 3397°/s > 1500",
+    "LeftHand: 3 picos aislados",
+    "RightFoot: 2 picos aislados",
+    "RightToes: 1721°/s > 900",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "caer_de_espaldas",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "77_18.amc",
+   "recorte": [
+    1.5,
+    5.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Cae de espaldas hasta quedar tendido (levantarse leído al revés, 1,6x)",
+   "etiquetas": [
+    "caída",
+    "combate",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": -0.0584,
+   "duracion_s": 2.1833,
+   "cuadros": 131,
+   "archivo": "clips/cmu/caer_de_espaldas.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "LeftUpperArm: 1153°/s > 900",
+    "LeftLowerLeg: 1 picos aislados",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "bajar_a_rodilla",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "77_16.amc",
+   "recorte": [
+    2.8,
+    3.8
+   ],
+   "velocidad_mps": null,
+   "descripcion": "De pie a una rodilla en el suelo (levantarse leído al revés)",
+   "etiquetas": [
+    "agacharse",
+    "combate",
+    "rodilla",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": -0.1311,
+   "duracion_s": 1.0,
+   "cuadros": 60,
+   "archivo": "clips/cmu/bajar_a_rodilla.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "levantarse_de_rodilla",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "77_16.amc",
+   "recorte": [
+    2.8,
+    3.8
+   ],
+   "velocidad_mps": null,
+   "descripcion": "De rodilla en el suelo a de pie",
+   "etiquetas": [
+    "combate",
+    "levantarse",
+    "rodilla",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.1781,
+   "duracion_s": 1.0,
+   "cuadros": 60,
+   "archivo": "clips/cmu/levantarse_de_rodilla.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "agacharse_esquivar",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "77_09.amc",
+   "recorte": [
+    1.2,
+    4.2
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Se agacha para esquivar algo que viene volando y se levanta",
+   "etiquetas": [
+    "agacharse",
+    "combate",
+    "esquiva",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.0943,
+   "duracion_s": 3.0,
+   "cuadros": 180,
+   "archivo": "clips/cmu/agacharse_esquivar.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "Neck: 530°/s > 500",
+    "LeftUpperLeg: fuera de límite 2.2°",
+    "LeftFoot: fuera de límite 1.2°",
+    "RightUpperLeg: fuera de límite 1.5°"
+   ]
+  },
+  {
+   "id": "patada_frontal",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "135_04.amc",
+   "recorte": [
+    2.4,
+    4.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Patada frontal con la derecha (karate)",
+   "etiquetas": [
+    "combate",
+    "patada",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.9363,
+   "duracion_s": 1.6,
+   "cuadros": 96,
+   "archivo": "clips/cmu/patada_frontal.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "RightUpperLeg: 970°/s > 900",
+    "LeftUpperLeg: fuera de límite 1.0°"
+   ]
+  },
+  {
+   "id": "patada_circular",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "135_07.amc",
+   "recorte": [
+    0.3,
+    2.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Patada circular con la derecha (mawashi geri)",
+   "etiquetas": [
+    "combate",
+    "patada",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.6973,
+   "duracion_s": 1.7,
+   "cuadros": 102,
+   "archivo": "clips/cmu/patada_circular.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "salto_patada",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "90_05.amc",
+   "recorte": [
+    0.8,
+    3.6
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Carrera corta, salto con giro y patada en el aire",
+   "etiquetas": [
+    "combate",
+    "patada",
+    "salto",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.4763,
+   "duracion_s": 2.8,
+   "cuadros": 168,
+   "archivo": "clips/cmu/salto_patada.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "Hips: 500°/s > 500",
+    "LeftUpperArm: 935°/s > 900",
+    "LeftLowerLeg: 1 picos aislados",
+    "pie L: patina 5.1 mm"
+   ]
+  },
+  {
+   "id": "lanzar_izquierda",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "141_11.amc",
+   "recorte": [
+    1.2,
+    3.4
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Lanza un objeto con la mano izquierda (toma espejada)",
+   "etiquetas": [
+    "combate",
+    "lanzamiento",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": -0.2529,
+   "duracion_s": 2.2,
+   "cuadros": 132,
+   "archivo": "clips/cmu/lanzar_izquierda.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "LeftLowerLeg: 1 picos aislados",
+    "RightLowerLeg: 1 picos aislados",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "estocada_avance",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "144_11.amc",
+   "recorte": [
+    3.2,
+    5.6
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Estocada: paso largo adelante bajando la cadera y vuelta (actriz)",
+   "etiquetas": [
+    "combate",
+    "estocada",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": -0.0046,
+   "duracion_s": 2.4,
+   "cuadros": 144,
+   "archivo": "clips/cmu/estocada_avance.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "RightUpperLeg: 1 picos aislados",
+    "RightLowerLeg: 1070°/s > 900",
+    "RightLowerLeg: 2 picos aislados",
+    "RightFoot: 1 picos aislados",
+    "pie R: patina 6.0 mm"
+   ]
+  },
+  {
+   "id": "paso_lateral_lento",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "143_40.amc",
+   "recorte": [
+    0.8,
+    2.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Un paso lateral cruzando, más lento que la toma (0,7x)",
+   "etiquetas": [
+    "combate",
+    "paso lateral",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": -0.2067,
+   "duracion_s": 1.7167,
+   "cuadros": 103,
+   "archivo": "clips/cmu/paso_lateral_lento.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "lanzarse_de_bruces",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "90_16.amc",
+   "recorte": [
+    2.0,
+    5.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Se lanza de bruces al suelo (zambullida) desde de pie",
+   "etiquetas": [
+    "caída",
+    "combate",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.1193,
+   "duracion_s": 3.0,
+   "cuadros": 180,
+   "archivo": "clips/cmu/lanzarse_de_bruces.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "LeftUpperArm: 983°/s > 900",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "esgrima_ataques",
+   "fuente": "cmu",
+   "grupo": "combate",
+   "toma": "02_09.amc",
+   "recorte": [
+    2.0,
+    7.5
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Esgrima de pie: ataques con estocada (toma «swordplay»); brazos a rehacer con el arma",
+   "etiquetas": [
+    "combate",
+    "esgrima",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.0283,
+   "duracion_s": 5.5,
+   "cuadros": 330,
+   "archivo": "clips/cmu/esgrima_ataques.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "caminar",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_47.amc",
+   "recorte": null,
+   "velocidad_mps": 1.3,
+   "descripcion": "Caminar normal, ciclo de 2 pasos",
+   "etiquetas": [
+    "caminar",
+    "ciclo",
+    "locomocion"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 1.4732,
+   "duracion_s": 1.1333,
+   "cuadros": 68,
+   "archivo": "clips/cmu/caminar.json",
+   "archivo_en_sitio": "clips/cmu/caminar_sitio.json",
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "pie R: patina 6.7 mm"
+   ]
+  },
+  {
+   "id": "trotar",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_36.amc",
+   "recorte": null,
+   "velocidad_mps": 2.5,
+   "descripcion": "Trote",
+   "etiquetas": [
+    "ciclo",
+    "locomocion",
+    "trote"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 2.1233,
+   "duracion_s": 0.85,
+   "cuadros": 51,
+   "archivo": "clips/cmu/trotar.json",
+   "archivo_en_sitio": "clips/cmu/trotar_sitio.json",
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "correr",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "35_22.amc",
+   "recorte": null,
+   "velocidad_mps": 3.8,
+   "descripcion": "Carrera",
+   "etiquetas": [
+    "ciclo",
+    "correr",
+    "locomocion"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 2.53,
+   "duracion_s": 0.6667,
+   "cuadros": 40,
+   "archivo": "clips/cmu/correr.json",
+   "archivo_en_sitio": "clips/cmu/correr_sitio.json",
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "RightFoot: 1 picos aislados"
+   ]
+  },
+  {
+   "id": "esprintar",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_46.amc",
+   "recorte": null,
+   "velocidad_mps": 5.0,
+   "descripcion": "Esprint",
+   "etiquetas": [
+    "ciclo",
+    "esprint",
+    "locomocion"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 2.8362,
+   "duracion_s": 0.5667,
+   "cuadros": 34,
+   "archivo": "clips/cmu/esprintar.json",
+   "archivo_en_sitio": "clips/cmu/esprintar_sitio.json",
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "pie R: patina 8.8 mm"
+   ]
+  },
+  {
+   "id": "arrancar_trotar",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "104_06.amc",
+   "recorte": [
+    0.1,
+    2.45
+   ],
+   "velocidad_mps": null,
+   "descripcion": "De parado a trote (~2,7 m/s)",
+   "etiquetas": [
+    "arranque",
+    "locomocion",
+    "toma única",
+    "trote"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 4.1931,
+   "duracion_s": 2.35,
+   "cuadros": 141,
+   "archivo": "clips/cmu/arrancar_trotar.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "LeftFoot: fuera de límite 2.3°",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "arrancar_correr",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "104_53.amc",
+   "recorte": [
+    0.3,
+    2.25
+   ],
+   "velocidad_mps": null,
+   "descripcion": "De parado a carrera (~3,8 m/s)",
+   "etiquetas": [
+    "arranque",
+    "correr",
+    "locomocion",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 3.6442,
+   "duracion_s": 1.95,
+   "cuadros": 117,
+   "archivo": "clips/cmu/arrancar_correr.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "frenar_caminar",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_33.amc",
+   "recorte": [
+    0.9,
+    2.4
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Caminar lento hasta detenerse",
+   "etiquetas": [
+    "caminar",
+    "frenada",
+    "locomocion",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.6553,
+   "duracion_s": 1.4833,
+   "cuadros": 89,
+   "archivo": "clips/cmu/frenar_caminar.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "pie L: patina 5.4 mm"
+   ]
+  },
+  {
+   "id": "frenar_correr",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "104_56.amc",
+   "recorte": [
+    0.5,
+    3.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Carrera (~3,9 m/s) hasta detenerse",
+   "etiquetas": [
+    "correr",
+    "frenada",
+    "locomocion",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 2.4947,
+   "duracion_s": 2.5,
+   "cuadros": 150,
+   "archivo": "clips/cmu/frenar_correr.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "LeftLowerLeg: 1 picos aislados",
+    "pie L: patina 5.9 mm"
+   ]
+  },
+  {
+   "id": "frenado_brusco",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_08.amc",
+   "recorte": [
+    0.2,
+    2.0
+   ],
+   "velocidad_mps": null,
+   "descripcion": "Frenado brusco desde ~3,5 m/s",
+   "etiquetas": [
+    "frenada",
+    "locomocion",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 2.391,
+   "duracion_s": 1.8,
+   "cuadros": 108,
+   "archivo": "clips/cmu/frenado_brusco.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "RightUpperLeg: 1 picos aislados",
+    "RightLowerLeg: 1 picos aislados",
+    "pie R: patina 5.5 mm"
+   ]
+  },
+  {
+   "id": "giro90_izq_trote",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_41.amc",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Trote con giro de 90° a la izquierda",
+   "etiquetas": [
+    "locomocion",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 2.1437,
+   "duracion_s": 1.3333,
+   "cuadros": 80,
+   "archivo": "clips/cmu/giro90_izq_trote.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "giro90_der_trote",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_43.amc",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Trote con giro de 90° a la derecha",
+   "etiquetas": [
+    "locomocion",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 2.417,
+   "duracion_s": 1.75,
+   "cuadros": 105,
+   "archivo": "clips/cmu/giro90_der_trote.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "giro90_izq_correr",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_51.amc",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Carrera con giro de 90° a la izquierda",
+   "etiquetas": [
+    "correr",
+    "locomocion",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 2.8109,
+   "duracion_s": 1.4833,
+   "cuadros": 89,
+   "archivo": "clips/cmu/giro90_izq_correr.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": []
+  },
+  {
+   "id": "giro90_der_correr",
+   "fuente": "cmu",
+   "grupo": "locomocion",
+   "toma": "16_53.amc",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Carrera con giro de 90° a la derecha",
+   "etiquetas": [
+    "correr",
+    "locomocion",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 2.4624,
+   "duracion_s": 1.2,
+   "cuadros": 72,
+   "archivo": "clips/cmu/giro90_der_correr.json",
+   "archivo_en_sitio": null,
+   "licencia": "Uso libre: copiar, modificar y redistribuir sin permiso, también en productos comerciales; no revender la base tal cual",
+   "atribucion": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "avisos": [
+    "pie L: patina 5.8 mm"
+   ]
+  }
+ ]
+}

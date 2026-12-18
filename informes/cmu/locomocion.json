@@ -1,0 +1,514 @@
+{
+ "caminar": {
+  "repaired_frames": {},
+  "rate": 0.986,
+  "speed_mps": 1.3,
+  "frames": 68,
+  "seam_sum_deg": 54.4,
+  "seam_max_deg": 10.3,
+  "clamped_deg": {
+   "UpperChest": 0.84,
+   "Head": 1.03,
+   "LeftLowerArm": 2.5,
+   "LeftHand": 0.86,
+   "RightLowerArm": 2.49,
+   "RightHand": 0.97,
+   "LeftUpperLeg": 8.11,
+   "LeftLowerLeg": 9.3,
+   "LeftToes": 14.57,
+   "RightLowerLeg": 0.41,
+   "RightFoot": 4.68,
+   "RightToes": 12.89
+  },
+  "warnings": [
+   "pie R: patina 6.7 mm"
+  ],
+  "skate_mm": {
+   "L": 0.9,
+   "R": 6.7
+  },
+  "hips_dy_cm": 0.47,
+  "max_ang_speed": {
+   "LeftLowerLeg": 447,
+   "RightToes": 421,
+   "RightLowerLeg": 417,
+   "RightFoot": 352,
+   "LeftFoot": 318
+  }
+ },
+ "trotar": {
+  "repaired_frames": {},
+  "rate": 0.933,
+  "speed_mps": 2.498,
+  "frames": 51,
+  "seam_sum_deg": 75.8,
+  "seam_max_deg": 8.9,
+  "clamped_deg": {
+   "UpperChest": 4.38,
+   "LeftLowerArm": 3.08,
+   "LeftHand": 0.09,
+   "RightLowerArm": 2.92,
+   "RightHand": 4.22,
+   "LeftLowerLeg": 0.43,
+   "LeftFoot": 7.4,
+   "LeftToes": 12.67,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 4.71,
+   "RightToes": 17.49
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 1.6,
+   "R": 2.6
+  },
+  "hips_dy_cm": 1.5,
+  "max_ang_speed": {
+   "LeftFoot": 545,
+   "RightLowerLeg": 492,
+   "LeftLowerLeg": 453,
+   "RightFoot": 430,
+   "RightUpperLeg": 348
+  }
+ },
+ "correr": {
+  "repaired_frames": {},
+  "rate": 1.115,
+  "speed_mps": 3.795,
+  "frames": 40,
+  "seam_sum_deg": 98.2,
+  "seam_max_deg": 13.7,
+  "clamped_deg": {
+   "UpperChest": 8.02,
+   "LeftLowerArm": 4.36,
+   "LeftHand": 0.05,
+   "RightLowerArm": 3.24,
+   "RightHand": 20.65,
+   "LeftUpperLeg": 0.06,
+   "LeftLowerLeg": 0.43,
+   "LeftFoot": 2.97,
+   "LeftToes": 10.95,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 12.26,
+   "RightToes": 15.59
+  },
+  "warnings": [
+   "RightFoot: 1 picos aislados"
+  ],
+  "skate_mm": {
+   "L": 1.3,
+   "R": 1.4
+  },
+  "hips_dy_cm": 1.67,
+  "max_ang_speed": {
+   "LeftLowerLeg": 726,
+   "LeftFoot": 688,
+   "RightLowerLeg": 685,
+   "RightFoot": 639,
+   "RightUpperLeg": 489
+  }
+ },
+ "esprintar": {
+  "repaired_frames": {
+   "LeftHand": 1,
+   "RightToes": 18
+  },
+  "rate": 1.212,
+  "speed_mps": 5.005,
+  "frames": 34,
+  "seam_sum_deg": 128.4,
+  "seam_max_deg": 15.3,
+  "clamped_deg": {
+   "UpperChest": 4.56,
+   "LeftLowerArm": 2.91,
+   "LeftHand": 0.05,
+   "RightLowerArm": 5.09,
+   "RightHand": 12.12,
+   "LeftUpperLeg": 4.89,
+   "LeftLowerLeg": 0.44,
+   "LeftToes": 12.96,
+   "RightLowerLeg": 0.42,
+   "RightFoot": 8.62,
+   "RightToes": 14.61
+  },
+  "warnings": [
+   "pie R: patina 8.8 mm"
+  ],
+  "skate_mm": {
+   "L": 3.5,
+   "R": 8.8
+  },
+  "hips_dy_cm": 1.65,
+  "max_ang_speed": {
+   "RightLowerLeg": 770,
+   "RightFoot": 715,
+   "LeftLowerLeg": 711,
+   "LeftFoot": 669,
+   "RightUpperLeg": 643
+  }
+ },
+ "arrancar_trotar": {
+  "repaired_frames": {
+   "LeftFoot": 20,
+   "RightFoot": 23
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 141,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 7.87,
+   "UpperChest": 3.78,
+   "Neck": 12.98,
+   "Head": 9.05,
+   "LeftUpperArm": 6.96,
+   "LeftLowerArm": 2.25,
+   "LeftHand": 28.03,
+   "RightUpperArm": 9.9,
+   "RightLowerArm": 2.22,
+   "RightHand": 5.49,
+   "LeftUpperLeg": 6.51,
+   "LeftLowerLeg": 1.04,
+   "LeftFoot": 16.58,
+   "LeftToes": 9.88,
+   "RightUpperLeg": 1.09,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 14.99,
+   "RightToes": 15.78
+  },
+  "warnings": [
+   "LeftFoot: fuera de límite 2.3°",
+   "salto vertical de cadera"
+  ],
+  "skate_mm": {
+   "L": 3.2,
+   "R": 2.3
+  },
+  "hips_dy_cm": 2.04,
+  "max_ang_speed": {
+   "LeftLowerLeg": 850,
+   "RightLowerLeg": 734,
+   "LeftUpperLeg": 532,
+   "RightUpperLeg": 514,
+   "RightFoot": 474
+  }
+ },
+ "arrancar_correr": {
+  "repaired_frames": {
+   "LeftFoot": 10,
+   "RightFoot": 18,
+   "RightToes": 12
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 117,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 6.4,
+   "UpperChest": 2.49,
+   "Neck": 5.46,
+   "Head": 8.53,
+   "LeftLowerArm": 2.1,
+   "LeftHand": 17.81,
+   "RightUpperArm": 4.14,
+   "RightLowerArm": 2.08,
+   "RightHand": 11.31,
+   "LeftUpperLeg": 8.87,
+   "LeftLowerLeg": 0.43,
+   "LeftFoot": 14.46,
+   "LeftToes": 13.3,
+   "RightUpperLeg": 1.19,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 13.08,
+   "RightToes": 15.01
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 2.5,
+   "R": 1.9
+  },
+  "hips_dy_cm": 0.99,
+  "max_ang_speed": {
+   "RightLowerLeg": 759,
+   "RightUpperLeg": 694,
+   "LeftUpperLeg": 639,
+   "LeftLowerLeg": 623,
+   "RightFoot": 549
+  }
+ },
+ "frenar_caminar": {
+  "repaired_frames": {
+   "RightToes": 2
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 89,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "UpperChest": 0.54,
+   "Head": 0.81,
+   "LeftLowerArm": 2.13,
+   "LeftHand": 0.91,
+   "RightLowerArm": 2.26,
+   "RightHand": 0.85,
+   "LeftLowerLeg": 0.43,
+   "LeftToes": 11.94,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 0.56,
+   "RightToes": 9.97
+  },
+  "warnings": [
+   "pie L: patina 5.4 mm"
+  ],
+  "skate_mm": {
+   "L": 5.4,
+   "R": 1.0
+  },
+  "hips_dy_cm": 0.31,
+  "max_ang_speed": {
+   "LeftLowerLeg": 592,
+   "RightLowerLeg": 396,
+   "LeftFoot": 395,
+   "LeftToes": 347,
+   "RightFoot": 276
+  }
+ },
+ "frenar_correr": {
+  "repaired_frames": {
+   "RightToes": 2
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 150,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 7.29,
+   "UpperChest": 2.62,
+   "Head": 9.47,
+   "LeftUpperArm": 4.4,
+   "LeftLowerArm": 2.38,
+   "LeftHand": 9.74,
+   "RightUpperArm": 10.89,
+   "RightLowerArm": 2.09,
+   "RightHand": 9.91,
+   "LeftLowerLeg": 0.44,
+   "LeftFoot": 3.04,
+   "LeftToes": 10.3,
+   "RightUpperLeg": 4.21,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 5.29,
+   "RightToes": 7.37
+  },
+  "warnings": [
+   "LeftLowerLeg: 1 picos aislados",
+   "pie L: patina 5.9 mm"
+  ],
+  "skate_mm": {
+   "L": 5.9,
+   "R": 1.8
+  },
+  "hips_dy_cm": 1.83,
+  "max_ang_speed": {
+   "RightLowerLeg": 777,
+   "RightUpperLeg": 588,
+   "LeftLowerLeg": 576,
+   "LeftUpperArm": 568,
+   "LeftUpperLeg": 528
+  }
+ },
+ "frenado_brusco": {
+  "repaired_frames": {},
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 108,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "UpperChest": 4.47,
+   "Head": 1.21,
+   "LeftLowerArm": 3.39,
+   "LeftHand": 0.71,
+   "RightLowerArm": 2.64,
+   "RightHand": 6.86,
+   "LeftLowerLeg": 0.42,
+   "LeftFoot": 7.11,
+   "LeftToes": 13.88,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 0.07,
+   "RightToes": 11.08
+  },
+  "warnings": [
+   "RightUpperLeg: 1 picos aislados",
+   "RightLowerLeg: 1 picos aislados",
+   "pie R: patina 5.5 mm"
+  ],
+  "skate_mm": {
+   "L": 2.8,
+   "R": 5.5
+  },
+  "hips_dy_cm": 1.26,
+  "max_ang_speed": {
+   "LeftLowerLeg": 553,
+   "RightLowerLeg": 534,
+   "RightFoot": 478,
+   "RightToes": 462,
+   "LeftFoot": 406
+  }
+ },
+ "giro90_izq_trote": {
+  "repaired_frames": {
+   "RightToes": 1
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 80,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 2.28,
+   "UpperChest": 4.31,
+   "LeftLowerArm": 2.41,
+   "LeftHand": 0.09,
+   "RightLowerArm": 4.25,
+   "RightHand": 3.72,
+   "LeftLowerLeg": 0.43,
+   "LeftFoot": 13.11,
+   "LeftToes": 13.14,
+   "RightLowerLeg": 0.42,
+   "RightFoot": 7.34,
+   "RightToes": 20.2
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 3.3,
+   "R": 2.5
+  },
+  "hips_dy_cm": 1.37,
+  "max_ang_speed": {
+   "LeftFoot": 553,
+   "LeftLowerLeg": 492,
+   "RightLowerLeg": 484,
+   "RightFoot": 471,
+   "RightUpperLeg": 446
+  }
+ },
+ "giro90_der_trote": {
+  "repaired_frames": {
+   "Hips": 3,
+   "Spine": 3,
+   "LeftToes": 1,
+   "RightToes": 2
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 105,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "UpperChest": 4.18,
+   "Head": 1.0,
+   "LeftLowerArm": 2.49,
+   "LeftHand": 0.05,
+   "RightLowerArm": 3.0,
+   "RightHand": 3.65,
+   "LeftLowerLeg": 0.41,
+   "LeftFoot": 5.6,
+   "LeftToes": 19.51,
+   "RightLowerLeg": 0.41,
+   "RightFoot": 8.71,
+   "RightToes": 13.51
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 4.0,
+   "R": 1.1
+  },
+  "hips_dy_cm": 1.7,
+  "max_ang_speed": {
+   "RightUpperLeg": 718,
+   "LeftUpperLeg": 564,
+   "LeftFoot": 540,
+   "LeftLowerLeg": 535,
+   "RightLowerLeg": 495
+  }
+ },
+ "giro90_izq_correr": {
+  "repaired_frames": {
+   "Spine": 1
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 89,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 1.64,
+   "UpperChest": 4.74,
+   "LeftLowerArm": 2.64,
+   "LeftHand": 0.03,
+   "RightLowerArm": 2.55,
+   "RightHand": 12.75,
+   "LeftLowerLeg": 0.42,
+   "LeftFoot": 7.68,
+   "LeftToes": 11.6,
+   "RightLowerLeg": 0.43,
+   "RightFoot": 2.63,
+   "RightToes": 20.19
+  },
+  "warnings": [],
+  "skate_mm": {
+   "L": 2.4,
+   "R": 4.2
+  },
+  "hips_dy_cm": 1.28,
+  "max_ang_speed": {
+   "LeftFoot": 783,
+   "RightLowerLeg": 625,
+   "LeftLowerLeg": 592,
+   "RightFoot": 557,
+   "LeftUpperLeg": 488
+  }
+ },
+ "giro90_der_correr": {
+  "repaired_frames": {
+   "LeftToes": 12
+  },
+  "rate": 1.0,
+  "speed_mps": null,
+  "frames": 72,
+  "seam_sum_deg": null,
+  "seam_max_deg": null,
+  "clamped_deg": {
+   "Spine": 1.36,
+   "UpperChest": 5.26,
+   "LeftLowerArm": 1.69,
+   "LeftHand": 0.1,
+   "RightLowerArm": 3.71,
+   "RightHand": 1.83,
+   "LeftLowerLeg": 0.42,
+   "LeftFoot": 3.46,
+   "LeftToes": 19.25,
+   "RightLowerLeg": 0.42,
+   "RightFoot": 7.5,
+   "RightToes": 12.42
+  },
+  "warnings": [
+   "pie L: patina 5.8 mm"
+  ],
+  "skate_mm": {
+   "L": 5.8,
+   "R": 1.9
+  },
+  "hips_dy_cm": 1.15,
+  "max_ang_speed": {
+   "LeftFoot": 682,
+   "RightLowerLeg": 628,
+   "LeftLowerLeg": 548,
+   "RightUpperLeg": 437,
+   "RightFoot": 434
+  }
+ }
+}
