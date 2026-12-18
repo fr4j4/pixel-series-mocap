@@ -13,7 +13,8 @@ ETIQUETAS = {  # palabra del id -> etiqueta
     'frenado': 'frenada', 'giro': 'giro', 'retroceder': 'retroceso', 'patada': 'patada', 'salto': 'salto', 'caer': 'caída',
     'caida': 'caída', 'rodilla': 'rodilla', 'rodillas': 'rodilla', 'esquivar': 'esquiva', 'agacharse': 'agacharse', 'estocada': 'estocada',
     'esgrima': 'esgrima', 'guardia': 'guardia', 'lanzar': 'lanzamiento', 'lanzarse': 'caída', 'espera': 'espera', 'paso': 'paso lateral',
-    'lateral': 'paso lateral', 'levantarse': 'levantarse', 'bajar': 'agacharse', 'arma': 'arma en mano',
+    'lateral': 'paso lateral', 'golpe': 'golpe', 'recibido': 'golpe recibido', 'muerte': 'muerte', 'rodar': 'voltereta', 'espada': 'espada',
+    'formal': 'formal', 'agachado': 'agachado', 'directo': 'puño', 'cruzado': 'puño', 'q': 'quaternius', 'ataque': 'ataque', 'avanzar': 'avance', 'levantarse': 'levantarse', 'bajar': 'agacharse', 'arma': 'arma en mano',
 }
 
 def main():
@@ -33,7 +34,8 @@ def main():
                                 | ({'ciclo'} if d['loop'] else {'toma única'}))
             clips.append({
                 'id': cid, 'fuente': fuente, 'grupo': grupo,
-                'toma': c['file'], 'recorte': c.get('trim_s'), 'velocidad_mps': c.get('speed') or informe[cid].get('speed_mps'),
+                'origen': 'animación a mano' if fuente.startswith('quaternius') else 'captura de movimiento',
+                'toma': c.get('animation') or c['file'], 'recorte': c.get('trim_s'), 'velocidad_mps': c.get('speed') or informe[cid].get('speed_mps'),
                 'descripcion': c['description'], 'etiquetas': etiquetas,
                 'fps': d['fps'], 'bucle': d['loop'], 'avance_m': d['avance_m'], 'duracion_s': d['duracion_s'], 'cuadros': len(d['frames']),
                 'archivo': str(archivo.relative_to(RAIZ)), 'archivo_en_sitio': str(sitio.relative_to(RAIZ)) if sitio.exists() else None,

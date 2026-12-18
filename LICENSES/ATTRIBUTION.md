@@ -10,11 +10,17 @@ Al usarlos hay que mantener la atribución de su fuente.
 - Atribución: *The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.*
 - Clips: `clips/cmu/`.
 
+## Quaternius Universal Animation Library (Standard)
+
+- Página: https://quaternius.com/packs/universalanimationlibrary.html
+- Licencia: CC0 1.0 (dominio público). Texto en `LICENSES/quaternius-LICENSE.txt`.
+- Atribución: *Animations by Quaternius* (opcional, se agradece).
+- Son animaciones hechas a mano, no captura. Clips: `clips/quaternius-ual1/`.
+
 ## Fuentes previstas (aún sin clips)
 
 | Fuente | Licencia | Atribución |
 |---|---|---|
-| Quaternius Universal Animation Library | CC0 1.0 | Sin obligación; se agradece citar a Quaternius |
 | 100STYLE Dataset (Ian Mason, 2022) | CC BY 4.0 | *The 100STYLE Dataset - Ian Mason* |
 
 ## Fuentes que no se aceptan en este repo

@@ -11,6 +11,7 @@ Cada clip lleva su fuente, licencia y atribución. Solo hay fuentes que permiten
 | Fuente | Licencia | Clips | Carpeta |
 |---|---|---|---|
 | CMU Graphics Lab Motion Capture Database | Uso libre (no revender la base tal cual) | 33 (13 de locomoción, 20 de combate), más 5 versiones «en sitio» | [`clips/cmu/`](clips/cmu) |
+| Quaternius Universal Animation Library (Standard) | CC0 1.0 | 16 animaciones hechas a mano (no es captura) | [`clips/quaternius-ual1/`](clips/quaternius-ual1) |
 
 Las licencias y atribuciones están en [`LICENSES/ATTRIBUTION.md`](LICENSES/ATTRIBUTION.md). Quedan fuera, por licencia, Mixamo, AMASS, LaFAN1,
 Bandai Namco y SFU. Las bases crudas (ASF/AMC, BVH) y los videos no están en este repo.

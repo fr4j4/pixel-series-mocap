@@ -3,12 +3,13 @@
  "version": 1,
  "esqueleto": "generador de personajes: 53 huesos humanoides, nombres tipo VRM/Unity, Y arriba, frente +Z, metros, 60 fps",
  "formato_clip": "character-motion-clip v1 (ver docs/FORMATO.md)",
- "total": 33,
+ "total": 49,
  "clips": [
   {
    "id": "correr_arma_baja",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "35_22.amc",
    "recorte": null,
    "velocidad_mps": 3.8,
@@ -36,6 +37,7 @@
    "id": "arrancar_correr_arma_baja",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "104_53.amc",
    "recorte": [
     0.3,
@@ -65,6 +67,7 @@
    "id": "frenar_correr_arma_baja",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "104_56.amc",
    "recorte": [
     0.5,
@@ -97,6 +100,7 @@
    "id": "frenado_brusco_arma_baja",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "16_08.amc",
    "recorte": [
     0.2,
@@ -129,6 +133,7 @@
    "id": "guardia_espera",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "77_03.amc",
    "recorte": [
     3.0,
@@ -157,6 +162,7 @@
    "id": "espera_relajada",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "139_02.amc",
    "recorte": [
     0.0,
@@ -184,6 +190,7 @@
    "id": "retroceder",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "76_11.amc",
    "recorte": [
     0.5,
@@ -220,6 +227,7 @@
    "id": "caer_rodillas_desplomarse",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "77_16.amc",
    "recorte": [
     0.8,
@@ -254,6 +262,7 @@
    "id": "caer_de_espaldas",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "77_18.amc",
    "recorte": [
     1.5,
@@ -285,6 +294,7 @@
    "id": "bajar_a_rodilla",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "77_16.amc",
    "recorte": [
     2.8,
@@ -313,6 +323,7 @@
    "id": "levantarse_de_rodilla",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "77_16.amc",
    "recorte": [
     2.8,
@@ -341,6 +352,7 @@
    "id": "agacharse_esquivar",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "77_09.amc",
    "recorte": [
     1.2,
@@ -374,6 +386,7 @@
    "id": "patada_frontal",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "135_04.amc",
    "recorte": [
     2.4,
@@ -404,6 +417,7 @@
    "id": "patada_circular",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "135_07.amc",
    "recorte": [
     0.3,
@@ -431,6 +445,7 @@
    "id": "salto_patada",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "90_05.amc",
    "recorte": [
     0.8,
@@ -464,6 +479,7 @@
    "id": "lanzar_izquierda",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "141_11.amc",
    "recorte": [
     1.2,
@@ -495,6 +511,7 @@
    "id": "estocada_avance",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "144_11.amc",
    "recorte": [
     3.2,
@@ -528,6 +545,7 @@
    "id": "paso_lateral_lento",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "143_40.amc",
    "recorte": [
     0.8,
@@ -555,6 +573,7 @@
    "id": "lanzarse_de_bruces",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "90_16.amc",
    "recorte": [
     2.0,
@@ -585,6 +604,7 @@
    "id": "esgrima_ataques",
    "fuente": "cmu",
    "grupo": "combate",
+   "origen": "captura de movimiento",
    "toma": "02_09.amc",
    "recorte": [
     2.0,
@@ -612,6 +632,7 @@
    "id": "caminar",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_47.amc",
    "recorte": null,
    "velocidad_mps": 1.3,
@@ -638,6 +659,7 @@
    "id": "trotar",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_36.amc",
    "recorte": null,
    "velocidad_mps": 2.5,
@@ -662,6 +684,7 @@
    "id": "correr",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "35_22.amc",
    "recorte": null,
    "velocidad_mps": 3.8,
@@ -688,6 +711,7 @@
    "id": "esprintar",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_46.amc",
    "recorte": null,
    "velocidad_mps": 5.0,
@@ -714,6 +738,7 @@
    "id": "arrancar_trotar",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "104_06.amc",
    "recorte": [
     0.1,
@@ -745,6 +770,7 @@
    "id": "arrancar_correr",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "104_53.amc",
    "recorte": [
     0.3,
@@ -773,6 +799,7 @@
    "id": "frenar_caminar",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_33.amc",
    "recorte": [
     0.9,
@@ -803,6 +830,7 @@
    "id": "frenar_correr",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "104_56.amc",
    "recorte": [
     0.5,
@@ -834,6 +862,7 @@
    "id": "frenado_brusco",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_08.amc",
    "recorte": [
     0.2,
@@ -865,6 +894,7 @@
    "id": "giro90_izq_trote",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_41.amc",
    "recorte": null,
    "velocidad_mps": null,
@@ -888,6 +918,7 @@
    "id": "giro90_der_trote",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_43.amc",
    "recorte": null,
    "velocidad_mps": null,
@@ -911,6 +942,7 @@
    "id": "giro90_izq_correr",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_51.amc",
    "recorte": null,
    "velocidad_mps": null,
@@ -935,6 +967,7 @@
    "id": "giro90_der_correr",
    "fuente": "cmu",
    "grupo": "locomocion",
+   "origen": "captura de movimiento",
    "toma": "16_53.amc",
    "recorte": null,
    "velocidad_mps": null,
@@ -956,6 +989,485 @@
    "avisos": [
     "pie L: patina 5.8 mm"
    ]
+  },
+  {
+   "id": "q_caminar",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Walk_Loop",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Caminar normal",
+   "etiquetas": [
+    "animaciones",
+    "caminar",
+    "ciclo",
+    "quaternius"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0,
+   "duracion_s": 1.35,
+   "cuadros": 81,
+   "archivo": "clips/quaternius-ual1/q_caminar.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_caminar_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": []
+  },
+  {
+   "id": "q_caminar_formal",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Walk_Formal_Loop",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Caminar formal, erguido",
+   "etiquetas": [
+    "animaciones",
+    "caminar",
+    "ciclo",
+    "formal",
+    "quaternius"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0,
+   "duracion_s": 1.35,
+   "cuadros": 81,
+   "archivo": "clips/quaternius-ual1/q_caminar_formal.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_caminar_formal_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": []
+  },
+  {
+   "id": "q_trotar",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Jog_Fwd_Loop",
+   "recorte": null,
+   "velocidad_mps": 0.0,
+   "descripcion": "Trote",
+   "etiquetas": [
+    "animaciones",
+    "ciclo",
+    "quaternius",
+    "trote"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0,
+   "duracion_s": 0.9333,
+   "cuadros": 56,
+   "archivo": "clips/quaternius-ual1/q_trotar.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_trotar_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "LeftUpperLeg: 1029°/s > 900",
+    "LeftLowerLeg: 934°/s > 900",
+    "RightUpperLeg: 1016°/s > 900",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "q_esprintar",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Sprint_Loop",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Esprint",
+   "etiquetas": [
+    "animaciones",
+    "ciclo",
+    "esprint",
+    "quaternius"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0,
+   "duracion_s": 0.6667,
+   "cuadros": 40,
+   "archivo": "clips/quaternius-ual1/q_esprintar.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_esprintar_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "LeftUpperLeg: 1195°/s > 900",
+    "RightUpperLeg: 1322°/s > 900",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "q_agachado_avanzar",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Crouch_Fwd_Loop",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Avanzar agachado",
+   "etiquetas": [
+    "agachado",
+    "animaciones",
+    "avance",
+    "ciclo",
+    "quaternius"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0,
+   "duracion_s": 2.0167,
+   "cuadros": 121,
+   "archivo": "clips/quaternius-ual1/q_agachado_avanzar.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_agachado_avanzar_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "LeftUpperLeg: fuera de límite 1.8°"
+   ]
+  },
+  {
+   "id": "q_agachado_espera",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Crouch_Idle_Loop",
+   "recorte": null,
+   "velocidad_mps": 0.0,
+   "descripcion": "Espera agachado",
+   "etiquetas": [
+    "agachado",
+    "animaciones",
+    "ciclo",
+    "espera",
+    "quaternius"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0,
+   "duracion_s": 2.9333,
+   "cuadros": 176,
+   "archivo": "clips/quaternius-ual1/q_agachado_espera.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_agachado_espera_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "LeftUpperLeg: fuera de límite 2.0°"
+   ]
+  },
+  {
+   "id": "q_espera",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Idle_Loop",
+   "recorte": null,
+   "velocidad_mps": 0.0,
+   "descripcion": "Espera de pie, respirando",
+   "etiquetas": [
+    "animaciones",
+    "ciclo",
+    "espera",
+    "quaternius"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0001,
+   "duracion_s": 2.5,
+   "cuadros": 150,
+   "archivo": "clips/quaternius-ual1/q_espera.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_espera_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": []
+  },
+  {
+   "id": "q_salto",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Jump_Loop",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Salto en el aire",
+   "etiquetas": [
+    "animaciones",
+    "ciclo",
+    "quaternius",
+    "salto"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0,
+   "duracion_s": 2.5167,
+   "cuadros": 151,
+   "archivo": "clips/quaternius-ual1/q_salto.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_salto_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "LeftLowerLeg: 1 picos aislados"
+   ]
+  },
+  {
+   "id": "q_rodar",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Roll",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Voltereta hacia delante",
+   "etiquetas": [
+    "animaciones",
+    "quaternius",
+    "toma única",
+    "voltereta"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.0946,
+   "duracion_s": 1.4833,
+   "cuadros": 89,
+   "archivo": "clips/quaternius-ual1/q_rodar.json",
+   "archivo_en_sitio": null,
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "Hips: 746°/s > 500",
+    "LeftUpperArm: 9950°/s > 900",
+    "LeftUpperArm: 4 picos aislados",
+    "LeftLowerArm: 9984°/s > 1500",
+    "LeftLowerArm: 1 picos aislados",
+    "RightUpperArm: 925°/s > 900",
+    "LeftUpperLeg: 1207°/s > 900",
+    "LeftLowerLeg: 1636°/s > 900",
+    "RightUpperLeg: 1175°/s > 900",
+    "RightLowerLeg: 1640°/s > 900",
+    "RightLowerLeg: 1 picos aislados",
+    "RightFoot: 1497°/s > 900",
+    "RightFoot: 1 picos aislados",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "q_golpe_directo",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Punch_Jab",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Golpe directo de puño",
+   "etiquetas": [
+    "animaciones",
+    "golpe",
+    "puño",
+    "quaternius",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.0,
+   "duracion_s": 0.8833,
+   "cuadros": 53,
+   "archivo": "clips/quaternius-ual1/q_golpe_directo.json",
+   "archivo_en_sitio": null,
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "LeftUpperArm: 1370°/s > 900"
+   ]
+  },
+  {
+   "id": "q_golpe_cruzado",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Punch_Cross",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Golpe cruzado de puño",
+   "etiquetas": [
+    "animaciones",
+    "golpe",
+    "puño",
+    "quaternius",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.0,
+   "duracion_s": 1.0167,
+   "cuadros": 61,
+   "archivo": "clips/quaternius-ual1/q_golpe_cruzado.json",
+   "archivo_en_sitio": null,
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "LeftUpperArm: 964°/s > 900"
+   ]
+  },
+  {
+   "id": "q_golpe_recibido_pecho",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Hit_Chest",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Golpe recibido en el pecho",
+   "etiquetas": [
+    "animaciones",
+    "golpe",
+    "golpe recibido",
+    "quaternius",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.0229,
+   "duracion_s": 0.35,
+   "cuadros": 21,
+   "archivo": "clips/quaternius-ual1/q_golpe_recibido_pecho.json",
+   "archivo_en_sitio": null,
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "pie R: patina 8.6 mm"
+   ]
+  },
+  {
+   "id": "q_golpe_recibido_cabeza",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Hit_Head",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Golpe recibido en la cabeza",
+   "etiquetas": [
+    "animaciones",
+    "golpe",
+    "golpe recibido",
+    "quaternius",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.0,
+   "duracion_s": 0.45,
+   "cuadros": 27,
+   "archivo": "clips/quaternius-ual1/q_golpe_recibido_cabeza.json",
+   "archivo_en_sitio": null,
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": []
+  },
+  {
+   "id": "q_muerte",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Death01",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Caer muerto",
+   "etiquetas": [
+    "animaciones",
+    "muerte",
+    "quaternius",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.5283,
+   "duracion_s": 2.4167,
+   "cuadros": 145,
+   "archivo": "clips/quaternius-ual1/q_muerte.json",
+   "archivo_en_sitio": null,
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "Head: 656°/s > 500",
+    "LeftUpperArm: 4261°/s > 900",
+    "LeftUpperArm: 2 picos aislados",
+    "LeftLowerArm: 2113°/s > 1500",
+    "RightUpperArm: 1733°/s > 900",
+    "salto vertical de cadera",
+    "pie R: patina 7.4 mm"
+   ]
+  },
+  {
+   "id": "q_espada_ataque",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Sword_Attack",
+   "recorte": null,
+   "velocidad_mps": null,
+   "descripcion": "Ataque con espada a una mano",
+   "etiquetas": [
+    "animaciones",
+    "ataque",
+    "espada",
+    "quaternius",
+    "toma única"
+   ],
+   "fps": 60.0,
+   "bucle": false,
+   "avance_m": 0.0,
+   "duracion_s": 1.55,
+   "cuadros": 93,
+   "archivo": "clips/quaternius-ual1/q_espada_ataque.json",
+   "archivo_en_sitio": null,
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": [
+    "Hips: 696°/s > 500",
+    "UpperChest: 741°/s > 500",
+    "UpperChest: 1 picos aislados",
+    "Neck: 578°/s > 500",
+    "Head: 637°/s > 500",
+    "RightUpperArm: 1071°/s > 900",
+    "RightUpperLeg: 952°/s > 900",
+    "RightLowerLeg: 1 picos aislados",
+    "salto vertical de cadera"
+   ]
+  },
+  {
+   "id": "q_espada_espera",
+   "fuente": "quaternius-ual1",
+   "grupo": "animaciones",
+   "origen": "animación a mano",
+   "toma": "Sword_Idle",
+   "recorte": null,
+   "velocidad_mps": 0.0,
+   "descripcion": "Espera con espada a una mano",
+   "etiquetas": [
+    "animaciones",
+    "ciclo",
+    "espada",
+    "espera",
+    "quaternius"
+   ],
+   "fps": 60.0,
+   "bucle": true,
+   "avance_m": 0.0,
+   "duracion_s": 1.6667,
+   "cuadros": 100,
+   "archivo": "clips/quaternius-ual1/q_espada_espera.json",
+   "archivo_en_sitio": "clips/quaternius-ual1/q_espada_espera_sitio.json",
+   "licencia": "CC0 1.0",
+   "atribucion": "Animations by Quaternius (CC0, crédito opcional)",
+   "avisos": []
   }
  ]
 }

@@ -1,0 +1,142 @@
+{
+ "sources": {
+  "quaternius-ual1": {
+   "name": "Quaternius Universal Animation Library (Standard)",
+   "license": "CC0 1.0",
+   "attribution": "Animations by Quaternius (CC0, crédito opcional)",
+   "format": "glb",
+   "profile": "ual2",
+   "fps": 60
+  }
+ },
+ "clips": {
+  "q_caminar": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Walk_Loop",
+   "description": "Caminar normal",
+   "repeat": 4
+  },
+  "q_caminar_formal": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Walk_Formal_Loop",
+   "description": "Caminar formal, erguido",
+   "repeat": 4
+  },
+  "q_trotar": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Jog_Fwd_Loop",
+   "description": "Trote",
+   "ciclo": "completo"
+  },
+  "q_esprintar": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Sprint_Loop",
+   "description": "Esprint",
+   "ciclo": "completo"
+  },
+  "q_agachado_avanzar": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Crouch_Fwd_Loop",
+   "description": "Avanzar agachado",
+   "repeat": 4
+  },
+  "q_agachado_espera": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Crouch_Idle_Loop",
+   "description": "Espera agachado",
+   "ciclo": "completo"
+  },
+  "q_espera": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Idle_Loop",
+   "description": "Espera de pie, respirando",
+   "ciclo": "completo"
+  },
+  "q_salto": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Jump_Loop",
+   "description": "Salto en el aire",
+   "repeat": 4
+  },
+  "q_rodar": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Roll",
+   "description": "Voltereta hacia delante",
+   "loop": false
+  },
+  "q_golpe_directo": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Punch_Jab",
+   "description": "Golpe directo de puño",
+   "loop": false
+  },
+  "q_golpe_cruzado": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Punch_Cross",
+   "description": "Golpe cruzado de puño",
+   "loop": false
+  },
+  "q_golpe_recibido_pecho": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Hit_Chest",
+   "description": "Golpe recibido en el pecho",
+   "loop": false
+  },
+  "q_golpe_recibido_cabeza": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Hit_Head",
+   "description": "Golpe recibido en la cabeza",
+   "loop": false
+  },
+  "q_muerte": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Death01",
+   "description": "Caer muerto",
+   "loop": false
+  },
+  "q_espada_ataque": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Sword_Attack",
+   "description": "Ataque con espada a una mano",
+   "loop": false
+  },
+  "q_espada_espera": {
+   "source": "quaternius-ual1",
+   "format": "glb",
+   "file": "UAL1_Standard.glb",
+   "animation": "Sword_Idle",
+   "description": "Espera con espada a una mano",
+   "ciclo": "completo"
+  }
+ }
+}
