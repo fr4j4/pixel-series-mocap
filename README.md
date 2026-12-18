@@ -13,7 +13,7 @@ Cada clip lleva su fuente, licencia y atribución. Solo hay fuentes que permiten
 | CMU Graphics Lab Motion Capture Database | Uso libre (no revender la base tal cual) | 2.546: 2.513 tomas de la base y 33 clips de selección (locomoción y combate) | git, [`clips/cmu/`](clips/cmu) |
 | ACCAD Open Motion Project (Ohio State University) | CC BY 3.0 | 296 (Male 1, Male 2 y Female 1) | git, [`clips/accad/`](clips/accad) |
 | Quaternius Universal Animation Library (Standard) | CC0 1.0 | 16 animaciones hechas a mano (no es captura) | git, [`clips/quaternius-ual1/`](clips/quaternius-ual1) |
-| 100STYLE Dataset (Ian Mason) | CC BY 4.0 | 100 estilos de caminar, correr e idling | GitHub Releases (ver «Descargas a pedido») |
+| 100STYLE Dataset (Ian Mason) | CC BY 4.0 | 810 tomas: 100 estilos × 8 movimientos (caminar, correr, hacia atrás, de lado, idling y transiciones) | release `clips-100style-v1` (ver «Descargas a pedido») |
 
 Licencias y atribuciones: [`LICENSES/ATTRIBUTION.md`](LICENSES/ATTRIBUTION.md). Lo que queda fuera y por qué, abajo. Las bases crudas (ASF/AMC, BVH, C3D)
 y los videos no están en este repo.
@@ -49,8 +49,10 @@ esqueleto hay que volver a hornear.
 
 ## Descargas a pedido (100STYLE)
 
-100STYLE pesa demasiado para git (cientos de MB). Va como assets de un release de este repo; `catalogo.json` lo lista en `externos` con su campo `descarga`
-(URL de cada archivo y su tamaño). El motor puede bajar solo el estilo que necesite.
+100STYLE (810 tomas, 233 MB) va como assets del release [`clips-100style-v1`](../../releases/tag/clips-100style-v1): un `.tar` por estilo (`100style-<Estilo>.tar`) con sus 8 o más `.json.gz`.
+`catalogo.json` lista cada toma con su campo `descarga` (la URL del asset que la contiene) y `archivo_en_asset` (su ruta dentro del `.tar`); `externos/100style.json` trae además los
+assets con su tamaño. El motor puede bajar solo el estilo que necesite y guardarlo en caché. Mientras el repo sea privado, la descarga necesita un token con acceso al repo
+(`gh release download clips-100style-v1 -p '100style-Aeroplane.tar' -R <usuario>/pixel-series-mocap`).
 
 ## Cómo se hicieron
 

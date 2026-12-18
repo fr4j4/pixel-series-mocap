@@ -87,7 +87,12 @@ def main():
     fallidos = [{'fuente': f, 'id': cid, 'error': v['error']} for (f, cid), v in sorted(informes.items()) if 'error' in v and (f, cid) not in existentes]
     externos = []
     for f in sorted((RAIZ / 'externos').glob('*.json')) if (RAIZ / 'externos').exists() else []:
-        externos.append(json.loads(f.read_text()))
+        ext = json.loads(f.read_text())
+        url = {a['archivo']: a['descarga'] for a in ext['assets']}
+        for c in ext['clips']:  # los clips externos entran al catálogo con su `descarga` (el asset del release que los contiene)
+            clips.append({**{k: v for k, v in c.items() if k != 'asset'}, 'archivo': None, 'archivo_en_sitio': None, 'descarga': url[c['asset']],
+                          'etiquetas': etiquetar(c['descripcion'], {'toma única'} if not c['bucle'] else {'ciclo'}, ), 'avisos': c['avisos']})
+        externos.append({k: v for k, v in ext.items() if k != 'clips'})
     salida = {'schema': 'pixel-series-mocap-catalogo', 'version': 2,
               'esqueleto': 'generador de personajes: 53 huesos humanoides, nombres tipo VRM/Unity, Y arriba, frente +Z, metros, 60 fps',
               'formato_clip': 'character-motion-clip v1 (ver docs/FORMATO.md); los .json.gz son el mismo JSON con 4 decimales y gzip',
@@ -99,7 +104,7 @@ def main():
         w = csv.writer(f)
         w.writerow(['id', 'fuente', 'grupo', 'descripcion', 'etiquetas', 'duracion_s', 'bucle', 'avance_m', 'archivo'])
         for c in clips:
-            w.writerow([c['id'], c['fuente'], c['grupo'], c['descripcion'], ';'.join(c['etiquetas']), c['duracion_s'], c['bucle'], c['avance_m'], c['archivo']])
+            w.writerow([c['id'], c['fuente'], c['grupo'], c['descripcion'], ';'.join(c['etiquetas']), c['duracion_s'], c['bucle'], c['avance_m'], c['archivo'] or c['descarga']])
     print(len(clips), 'clips en catalogo.json', salida['por_fuente'], f'{len(fallidos)} tomas fallidas')
 
 
