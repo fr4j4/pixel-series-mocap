@@ -19,3 +19,7 @@
 - `meta.fuente`, `meta.licencia` y `meta.atribucion` viajan con cada clip.
 
 La especificación completa, con el pipeline de horneado y el reproductor, está en el `movimiento/README.md` de pixel-series-studio.
+
+## Archivos `.json.gz`
+
+Los clips de lote se guardan como `<id>.json.gz`: el mismo JSON, con todos los números a 4 decimales y comprimido con gzip. Al descomprimirlo es un clip idéntico en estructura a los `.json` de la selección. Las tomas de lote no son ciclos (`loop: false`); `fase` y `contactos` valen igual.
