@@ -19,6 +19,7 @@ ap.add_argument('--solo', nargs='*')
 ap.add_argument('--formato', default='cmu', choices=['cmu', 'bvh'], help='cmu: ASF/AMC; bvh: un BVH por toma')
 ap.add_argument('--perfil', help='perfil de retarget para BVH (accad, 100style…)')
 ap.add_argument('--sin-subcarpetas', action='store_true')
+ap.add_argument('--fps-toma', type=float, default=60.0, help='fps de las tomas BVH, para convertir recortes en cuadros a segundos')
 a = ap.parse_args()
 sys.path.insert(0, str(Path(a.estudio) / 'movimiento')); sys.path.insert(0, str(Path(a.estudio) / 'movimiento' / 'lib'))
 import hornear as H, retarget as RT, locomotion as L  # noqa: E402
@@ -52,6 +53,8 @@ for n, f in enumerate(tomas):
         d = idx.get(cid) or {}
         desc = d.get('descripcion', '') if isinstance(d, dict) else str(d)
         entry = dict(source=a.fuente, file=f, format='bvh', profile=a.perfil, loop=False, description=desc)
+        if isinstance(d, dict) and d.get('recorte_frames'):  # tramo útil de la toma (100STYLE: Frame_Cuts.csv); los cuadros son de la toma a su fps
+            entry['trim_s'] = [x / a.fps_toma for x in d['recorte_frames']]
     try:
         src, _ = H.load_source(entry, a.biblioteca)
         root = next(iter(src.pos))
